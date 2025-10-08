@@ -1,0 +1,2221 @@
+wav,bigram_start,bigram_end,phone_a,phone_b,window_index,window_start_time,window_end_time
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,0,0.39,0.4253125
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,1,0.418125,0.45343750000000005
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,2,0.44625000000000004,0.4815625
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,3,0.47437500000000005,0.5096875000000001
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,4,0.5025000000000001,0.5378125
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,5,0.530625,0.5659375
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,6,0.55875,0.5940624999999999
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,7,0.5868749999999999,0.6221874999999999
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,8,0.6149999999999999,0.6503124999999998
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,9,0.6431249999999998,0.6784374999999998
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,10,0.6712499999999998,0.7065624999999998
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,0,0.79,0.8253125
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,1,0.818125,0.8534375
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,2,0.84625,0.8815624999999999
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,3,0.8743749999999999,0.9096874999999999
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,4,0.9024999999999999,0.9378124999999998
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,0,0.88,0.9153125
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,1,0.908125,0.9434374999999999
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,2,0.9362499999999999,0.9715624999999999
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,3,0.9643749999999999,0.9996874999999998
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,4,0.9924999999999998,1.0278124999999998
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,5,1.020625,1.0559375
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,6,1.0487499999999998,1.0840625
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,0,0.96,0.9953124999999999
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,1,0.9881249999999999,1.0234375
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,2,1.0162499999999999,1.0515625
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,3,1.0443749999999998,1.0796875
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,4,1.0724999999999998,1.1078124999999999
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,5,1.1006249999999997,1.1359374999999998
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,6,1.1287499999999997,1.1640624999999998
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,0,2.24,2.2753125
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,1,2.2681250000000004,2.3034375000000002
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,2,2.2962500000000006,2.3315625000000004
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,3,2.3243750000000007,2.3596875000000006
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,4,2.352500000000001,2.387812500000001
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,5,2.380625000000001,2.415937500000001
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,6,2.4087500000000013,2.444062500000001
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,7,2.4368750000000015,2.4721875000000013
+.\data\Testaudio\Ai_Gen.wav,2.48,2.6,f,ɹ,0,2.48,2.5153125
+.\data\Testaudio\Ai_Gen.wav,2.48,2.6,f,ɹ,1,2.508125,2.5434375
+.\data\Testaudio\Ai_Gen.wav,2.48,2.6,f,ɹ,2,2.5362500000000003,2.5715625
+.\data\Testaudio\Ai_Gen.wav,2.48,2.6,f,ɹ,3,2.5643750000000005,2.5996875000000004
+.\data\Testaudio\Ai_Gen.wav,2.57,2.66,ɹ,ɐ,0,2.57,2.6053124999999997
+.\data\Testaudio\Ai_Gen.wav,2.57,2.66,ɹ,ɐ,1,2.598125,2.6334375
+.\data\Testaudio\Ai_Gen.wav,2.6,2.74,ɐ,m,0,2.6,2.6353125
+.\data\Testaudio\Ai_Gen.wav,2.6,2.74,ɐ,m,1,2.6281250000000003,2.6634375
+.\data\Testaudio\Ai_Gen.wav,2.6,2.74,ɐ,m,2,2.6562500000000004,2.6915625000000003
+.\data\Testaudio\Ai_Gen.wav,2.6,2.74,ɐ,m,3,2.6843750000000006,2.7196875000000005
+.\data\Testaudio\Ai_Gen.wav,2.74,2.83,n,ə,0,2.74,2.7753125
+.\data\Testaudio\Ai_Gen.wav,2.74,2.83,n,ə,1,2.7681250000000004,2.8034375000000002
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,0,2.77,2.8053125
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,1,2.798125,2.8334375
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,2,2.8262500000000004,2.8615625000000002
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,3,2.8543750000000006,2.8896875000000004
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,4,2.8825000000000007,2.9178125000000006
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,0,2.83,2.8653125
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,1,2.8581250000000002,2.8934375
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,2,2.8862500000000004,2.9215625000000003
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,3,2.9143750000000006,2.9496875000000005
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,4,2.942500000000001,2.9778125000000006
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,5,2.970625000000001,3.005937500000001
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,6,2.998750000000001,3.034062500000001
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,7,3.0268750000000013,3.062187500000001
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,0,2.94,2.9753125
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,1,2.968125,3.0034375
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,2,2.9962500000000003,3.0315625
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,3,3.0243750000000005,3.0596875000000003
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,4,3.0525000000000007,3.0878125000000005
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,5,3.080625000000001,3.1159375000000007
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,6,3.108750000000001,3.144062500000001
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,0,0.39,0.4253125
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,1,0.418125,0.45343750000000005
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,2,0.44625000000000004,0.4815625
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,3,0.47437500000000005,0.5096875000000001
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,4,0.5025000000000001,0.5378125
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,5,0.530625,0.5659375
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,6,0.55875,0.5940624999999999
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,7,0.5868749999999999,0.6221874999999999
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,8,0.6149999999999999,0.6503124999999998
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,9,0.6431249999999998,0.6784374999999998
+.\data\Testaudio\Ai_Gen.wav,0.39,0.71,a,m,10,0.6712499999999998,0.7065624999999998
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,0,0.79,0.8253125
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,1,0.818125,0.8534375
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,2,0.84625,0.8815624999999999
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,3,0.8743749999999999,0.9096874999999999
+.\data\Testaudio\Ai_Gen.wav,0.79,0.96,ɑ,mʲ,4,0.9024999999999999,0.9378124999999998
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,0,0.88,0.9153125
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,1,0.908125,0.9434374999999999
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,2,0.9362499999999999,0.9715624999999999
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,3,0.9643749999999999,0.9996874999999998
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,4,0.9924999999999998,1.0278124999999998
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,5,1.020625,1.0559375
+.\data\Testaudio\Ai_Gen.wav,0.88,1.09,mʲ,ɪ,6,1.0487499999999998,1.0840625
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,0,0.96,0.9953124999999999
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,1,0.9881249999999999,1.0234375
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,2,1.0162499999999999,1.0515625
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,3,1.0443749999999998,1.0796875
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,4,1.0724999999999998,1.1078124999999999
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,5,1.1006249999999997,1.1359374999999998
+.\data\Testaudio\Ai_Gen.wav,0.96,1.19,ɪ,ɹ,6,1.1287499999999997,1.1640624999999998
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,0,2.24,2.2753125
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,1,2.2681250000000004,2.3034375000000002
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,2,2.2962500000000006,2.3315625000000004
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,3,2.3243750000000007,2.3596875000000006
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,4,2.352500000000001,2.387812500000001
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,5,2.380625000000001,2.415937500000001
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,6,2.4087500000000013,2.444062500000001
+.\data\Testaudio\Ai_Gen.wav,2.24,2.48,a,m,7,2.4368750000000015,2.4721875000000013
+.\data\Testaudio\Ai_Gen.wav,2.48,2.6,f,ɹ,0,2.48,2.5153125
+.\data\Testaudio\Ai_Gen.wav,2.48,2.6,f,ɹ,1,2.508125,2.5434375
+.\data\Testaudio\Ai_Gen.wav,2.48,2.6,f,ɹ,2,2.5362500000000003,2.5715625
+.\data\Testaudio\Ai_Gen.wav,2.48,2.6,f,ɹ,3,2.5643750000000005,2.5996875000000004
+.\data\Testaudio\Ai_Gen.wav,2.57,2.66,ɹ,ɐ,0,2.57,2.6053124999999997
+.\data\Testaudio\Ai_Gen.wav,2.57,2.66,ɹ,ɐ,1,2.598125,2.6334375
+.\data\Testaudio\Ai_Gen.wav,2.6,2.74,ɐ,m,0,2.6,2.6353125
+.\data\Testaudio\Ai_Gen.wav,2.6,2.74,ɐ,m,1,2.6281250000000003,2.6634375
+.\data\Testaudio\Ai_Gen.wav,2.6,2.74,ɐ,m,2,2.6562500000000004,2.6915625000000003
+.\data\Testaudio\Ai_Gen.wav,2.6,2.74,ɐ,m,3,2.6843750000000006,2.7196875000000005
+.\data\Testaudio\Ai_Gen.wav,2.74,2.83,n,ə,0,2.74,2.7753125
+.\data\Testaudio\Ai_Gen.wav,2.74,2.83,n,ə,1,2.7681250000000004,2.8034375000000002
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,0,2.77,2.8053125
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,1,2.798125,2.8334375
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,2,2.8262500000000004,2.8615625000000002
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,3,2.8543750000000006,2.8896875000000004
+.\data\Testaudio\Ai_Gen.wav,2.77,2.94,ə,p,4,2.8825000000000007,2.9178125000000006
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,0,2.83,2.8653125
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,1,2.8581250000000002,2.8934375
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,2,2.8862500000000004,2.9215625000000003
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,3,2.9143750000000006,2.9496875000000005
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,4,2.942500000000001,2.9778125000000006
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,5,2.970625000000001,3.005937500000001
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,6,2.998750000000001,3.034062500000001
+.\data\Testaudio\Ai_Gen.wav,2.83,3.09,p,ɒː,7,3.0268750000000013,3.062187500000001
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,0,2.94,2.9753125
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,1,2.968125,3.0034375
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,2,2.9962500000000003,3.0315625
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,3,3.0243750000000005,3.0596875000000003
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,4,3.0525000000000007,3.0878125000000005
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,5,3.080625000000001,3.1159375000000007
+.\data\Testaudio\Ai_Gen.wav,2.94,3.17,ɒː,l,6,3.108750000000001,3.144062500000001
+.\data\Testaudio\New Recording.wav,0.31,0.37,h,ə,0,0.31,0.3453125
+.\data\Testaudio\New Recording.wav,0.34,0.42,ə,l,0,0.34,0.37531250000000005
+.\data\Testaudio\New Recording.wav,0.34,0.42,ə,l,1,0.36812500000000004,0.4034375
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,0,0.37,0.40531249999999996
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,1,0.398125,0.43343750000000003
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,2,0.42625,0.4615625
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,3,0.45437500000000003,0.48968750000000005
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,4,0.48250000000000004,0.5178125
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,5,0.510625,0.5459375
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,0,0.55,0.5853125
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,1,0.578125,0.6134375
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,2,0.60625,0.6415624999999999
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,3,0.6343749999999999,0.6696874999999999
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,4,0.6624999999999999,0.6978124999999998
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,5,0.6906249999999998,0.7259374999999998
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,6,0.7187499999999998,0.7540624999999997
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,7,0.7468749999999997,0.7821874999999997
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,8,0.7749999999999997,0.8103124999999997
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,9,0.8031249999999996,0.8384374999999996
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,10,0.8312499999999996,0.8665624999999996
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,0,0.89,0.9253125
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,1,0.918125,0.9534374999999999
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,2,0.9462499999999999,0.9815624999999999
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,3,0.9743749999999999,1.0096874999999998
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,4,1.0025,1.0378125
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,0,0.97,1.0053125
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,1,0.9981249999999999,1.0334375
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,2,1.0262499999999999,1.0615625
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,3,1.0543749999999998,1.0896875
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,4,1.0824999999999998,1.1178124999999999
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,5,1.1106249999999998,1.1459374999999998
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,6,1.1387499999999997,1.1740624999999998
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,7,1.1668749999999997,1.2021874999999997
+.\data\Testaudio\New Recording.wav,1.23,1.36,i,z,0,1.23,1.2653125
+.\data\Testaudio\New Recording.wav,1.23,1.36,i,z,1,1.258125,1.2934375
+.\data\Testaudio\New Recording.wav,1.23,1.36,i,z,2,1.28625,1.3215625
+.\data\Testaudio\New Recording.wav,1.23,1.36,i,z,3,1.3143749999999998,1.3496875
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,0,1.49,1.5253125
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,1,1.518125,1.5534375
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,2,1.54625,1.5815625
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,3,1.5743749999999999,1.6096875
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,4,1.6024999999999998,1.6378125
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,0,1.52,1.5553125
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,1,1.548125,1.5834375
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,2,1.57625,1.6115625
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,3,1.6043749999999999,1.6396875
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,4,1.6324999999999998,1.6678125
+.\data\Testaudio\New Recording.wav,1.64,1.72,ɪ,ɹ,0,1.64,1.6753125
+.\data\Testaudio\New Recording.wav,1.64,1.72,ɪ,ɹ,1,1.6681249999999999,1.7034375
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,0,1.83,1.8653125000000002
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,1,1.858125,1.8934375
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,2,1.88625,1.9215625
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,3,1.914375,1.9496875
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,4,1.9425,1.9778125
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,5,1.9706249999999998,2.0059375
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,6,1.9987499999999998,2.0340624999999997
+.\data\Testaudio\New Recording.wav,2.02,2.12,aj,v,0,2.02,2.0553125
+.\data\Testaudio\New Recording.wav,2.02,2.12,aj,v,1,2.048125,2.0834375
+.\data\Testaudio\New Recording.wav,2.02,2.12,aj,v,2,2.0762500000000004,2.1115625000000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,0,3.64,3.6753125
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,1,3.6681250000000003,3.7034375
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,2,3.6962500000000005,3.7315625000000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,3,3.7243750000000007,3.7596875000000005
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,4,3.752500000000001,3.7878125000000007
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,5,3.780625000000001,3.815937500000001
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,6,3.808750000000001,3.844062500000001
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,7,3.8368750000000014,3.8721875000000012
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,8,3.8650000000000015,3.9003125000000014
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,9,3.8931250000000017,3.9284375000000016
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,10,3.921250000000002,3.9565625000000018
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,11,3.949375000000002,3.984687500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,12,3.9775000000000023,4.012812500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,13,4.005625000000002,4.040937500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,14,4.033750000000002,4.069062500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,15,4.061875000000002,4.097187500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,16,4.0900000000000025,4.125312500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,17,4.118125000000003,4.153437500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,18,4.146250000000003,4.181562500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,19,4.174375000000003,4.209687500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,20,4.202500000000003,4.237812500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,21,4.230625000000003,4.265937500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,22,4.258750000000004,4.2940625000000034
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,23,4.286875000000004,4.322187500000004
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,24,4.315000000000004,4.350312500000004
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,25,4.343125000000004,4.378437500000004
+.\data\Testaudio\New Recording.wav,0.31,0.37,h,ə,0,0.31,0.3453125
+.\data\Testaudio\New Recording.wav,0.34,0.42,ə,l,0,0.34,0.37531250000000005
+.\data\Testaudio\New Recording.wav,0.34,0.42,ə,l,1,0.36812500000000004,0.4034375
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,0,0.37,0.40531249999999996
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,1,0.398125,0.43343750000000003
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,2,0.42625,0.4615625
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,3,0.45437500000000003,0.48968750000000005
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,4,0.48250000000000004,0.5178125
+.\data\Testaudio\New Recording.wav,0.37,0.55,l,əw,5,0.510625,0.5459375
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,0,0.55,0.5853125
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,1,0.578125,0.6134375
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,2,0.60625,0.6415624999999999
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,3,0.6343749999999999,0.6696874999999999
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,4,0.6624999999999999,0.6978124999999998
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,5,0.6906249999999998,0.7259374999999998
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,6,0.7187499999999998,0.7540624999999997
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,7,0.7468749999999997,0.7821874999999997
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,8,0.7749999999999997,0.8103124999999997
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,9,0.8031249999999996,0.8384374999999996
+.\data\Testaudio\New Recording.wav,0.55,0.89,m,ɑ,10,0.8312499999999996,0.8665624999999996
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,0,0.89,0.9253125
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,1,0.918125,0.9534374999999999
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,2,0.9462499999999999,0.9815624999999999
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,3,0.9743749999999999,1.0096874999999998
+.\data\Testaudio\New Recording.wav,0.89,1.04,n,e,4,1.0025,1.0378125
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,0,0.97,1.0053125
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,1,0.9981249999999999,1.0334375
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,2,1.0262499999999999,1.0615625
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,3,1.0543749999999998,1.0896875
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,4,1.0824999999999998,1.1178124999999999
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,5,1.1106249999999998,1.1459374999999998
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,6,1.1387499999999997,1.1740624999999998
+.\data\Testaudio\New Recording.wav,0.97,1.23,e,m,7,1.1668749999999997,1.2021874999999997
+.\data\Testaudio\New Recording.wav,1.23,1.36,i,z,0,1.23,1.2653125
+.\data\Testaudio\New Recording.wav,1.23,1.36,i,z,1,1.258125,1.2934375
+.\data\Testaudio\New Recording.wav,1.23,1.36,i,z,2,1.28625,1.3215625
+.\data\Testaudio\New Recording.wav,1.23,1.36,i,z,3,1.3143749999999998,1.3496875
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,0,1.49,1.5253125
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,1,1.518125,1.5534375
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,2,1.54625,1.5815625
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,3,1.5743749999999999,1.6096875
+.\data\Testaudio\New Recording.wav,1.49,1.64,ɑ,mʲ,4,1.6024999999999998,1.6378125
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,0,1.52,1.5553125
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,1,1.548125,1.5834375
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,2,1.57625,1.6115625
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,3,1.6043749999999999,1.6396875
+.\data\Testaudio\New Recording.wav,1.52,1.69,mʲ,ɪ,4,1.6324999999999998,1.6678125
+.\data\Testaudio\New Recording.wav,1.64,1.72,ɪ,ɹ,0,1.64,1.6753125
+.\data\Testaudio\New Recording.wav,1.64,1.72,ɪ,ɹ,1,1.6681249999999999,1.7034375
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,0,1.83,1.8653125000000002
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,1,1.858125,1.8934375
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,2,1.88625,1.9215625
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,3,1.914375,1.9496875
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,4,1.9425,1.9778125
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,5,1.9706249999999998,2.0059375
+.\data\Testaudio\New Recording.wav,1.83,2.06,l,aj,6,1.9987499999999998,2.0340624999999997
+.\data\Testaudio\New Recording.wav,2.02,2.12,aj,v,0,2.02,2.0553125
+.\data\Testaudio\New Recording.wav,2.02,2.12,aj,v,1,2.048125,2.0834375
+.\data\Testaudio\New Recording.wav,2.02,2.12,aj,v,2,2.0762500000000004,2.1115625000000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,0,3.64,3.6753125
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,1,3.6681250000000003,3.7034375
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,2,3.6962500000000005,3.7315625000000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,3,3.7243750000000007,3.7596875000000005
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,4,3.752500000000001,3.7878125000000007
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,5,3.780625000000001,3.815937500000001
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,6,3.808750000000001,3.844062500000001
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,7,3.8368750000000014,3.8721875000000012
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,8,3.8650000000000015,3.9003125000000014
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,9,3.8931250000000017,3.9284375000000016
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,10,3.921250000000002,3.9565625000000018
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,11,3.949375000000002,3.984687500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,12,3.9775000000000023,4.012812500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,13,4.005625000000002,4.040937500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,14,4.033750000000002,4.069062500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,15,4.061875000000002,4.097187500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,16,4.0900000000000025,4.125312500000002
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,17,4.118125000000003,4.153437500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,18,4.146250000000003,4.181562500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,19,4.174375000000003,4.209687500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,20,4.202500000000003,4.237812500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,21,4.230625000000003,4.265937500000003
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,22,4.258750000000004,4.2940625000000034
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,23,4.286875000000004,4.322187500000004
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,24,4.315000000000004,4.350312500000004
+.\data\Testaudio\New Recording.wav,3.64,4.38,i,n,25,4.343125000000004,4.378437500000004
+.\data\Testaudio\Test audio (1).wav,3.01,3.08,ð,a,0,3.01,3.0453124999999996
+.\data\Testaudio\Test audio (1).wav,3.01,3.08,ð,a,1,3.038125,3.0734375
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,0,3.08,3.1153125
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,1,3.1081250000000002,3.1434375
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,2,3.1362500000000004,3.1715625000000003
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,3,3.1643750000000006,3.1996875000000005
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,4,3.192500000000001,3.2278125000000006
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,5,3.220625000000001,3.255937500000001
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,6,3.248750000000001,3.284062500000001
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,7,3.2768750000000013,3.312187500000001
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,0,3.16,3.1953125
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,1,3.1881250000000003,3.2234375
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,2,3.2162500000000005,3.2515625000000004
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,3,3.2443750000000007,3.2796875000000005
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,4,3.272500000000001,3.3078125000000007
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,5,3.300625000000001,3.335937500000001
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,6,3.328750000000001,3.364062500000001
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,0,3.38,3.4153124999999998
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,1,3.408125,3.4434375
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,2,3.4362500000000002,3.4715625
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,3,3.4643750000000004,3.4996875000000003
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,4,3.4925000000000006,3.5278125000000005
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,5,3.520625000000001,3.5559375000000006
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,6,3.548750000000001,3.584062500000001
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,0,3.46,3.4953125
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,1,3.488125,3.5234375
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,2,3.5162500000000003,3.5515625
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,3,3.5443750000000005,3.5796875000000004
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,4,3.5725000000000007,3.6078125000000005
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,5,3.600625000000001,3.6359375000000007
+.\data\Testaudio\Test audio (1).wav,3.6,3.7,ɪ,s,0,3.6,3.6353125
+.\data\Testaudio\Test audio (1).wav,3.6,3.7,ɪ,s,1,3.6281250000000003,3.6634375
+.\data\Testaudio\Test audio (1).wav,3.6,3.7,ɪ,s,2,3.6562500000000004,3.6915625000000003
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,0,3.7,3.7353125
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,1,3.7281250000000004,3.7634375
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,2,3.7562500000000005,3.7915625000000004
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,3,3.7843750000000007,3.8196875000000006
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,4,3.812500000000001,3.8478125000000007
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,5,3.840625000000001,3.875937500000001
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,0,3.89,3.9253125
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,1,3.9181250000000003,3.9534375
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,2,3.9462500000000005,3.9815625000000003
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,3,3.9743750000000007,4.009687500000001
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,4,4.0025,4.0378125
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,0,3.93,3.9653125
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,1,3.9581250000000003,3.9934375
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,2,3.9862500000000005,4.021562500000001
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,3,4.014375,4.0496875
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,4,4.0425,4.0778125
+.\data\Testaudio\Test audio (1).wav,4.08,4.21,ɹ,i,0,4.08,4.1153125
+.\data\Testaudio\Test audio (1).wav,4.08,4.21,ɹ,i,1,4.108125,4.1434375
+.\data\Testaudio\Test audio (1).wav,4.08,4.21,ɹ,i,2,4.13625,4.1715625
+.\data\Testaudio\Test audio (1).wav,4.08,4.21,ɹ,i,3,4.164375000000001,4.1996875000000005
+.\data\Testaudio\Test audio (1).wav,4.18,4.26,i,ʎ,0,4.18,4.2153125
+.\data\Testaudio\Test audio (1).wav,4.18,4.26,i,ʎ,1,4.208125,4.2434375
+.\data\Testaudio\Test audio (1).wav,4.21,4.34,ʎ,iː,0,4.21,4.2453125
+.\data\Testaudio\Test audio (1).wav,4.21,4.34,ʎ,iː,1,4.238125,4.2734375
+.\data\Testaudio\Test audio (1).wav,4.21,4.34,ʎ,iː,2,4.26625,4.3015625
+.\data\Testaudio\Test audio (1).wav,4.21,4.34,ʎ,iː,3,4.2943750000000005,4.3296875
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,0,4.26,4.2953125
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,1,4.288125,4.3234375
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,2,4.31625,4.3515625
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,3,4.344375,4.3796875
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,4,4.3725000000000005,4.4078125
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,5,4.400625000000001,4.4359375000000005
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,6,4.428750000000001,4.464062500000001
+.\data\Testaudio\Test audio (1).wav,4.48,4.59,a,ɲ,0,4.48,4.5153125
+.\data\Testaudio\Test audio (1).wav,4.48,4.59,a,ɲ,1,4.508125000000001,4.5434375000000005
+.\data\Testaudio\Test audio (1).wav,4.48,4.59,a,ɲ,2,4.536250000000001,4.571562500000001
+.\data\Testaudio\Test audio (1).wav,4.55,4.66,ɲ,i,0,4.55,4.5853125
+.\data\Testaudio\Test audio (1).wav,4.55,4.66,ɲ,i,1,4.578125,4.6134375
+.\data\Testaudio\Test audio (1).wav,4.55,4.66,ɲ,i,2,4.60625,4.6415625
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,0,4.66,4.6953125
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,1,4.688125,4.7234375
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,2,4.7162500000000005,4.7515625
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,3,4.744375000000001,4.7796875000000005
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,4,4.772500000000001,4.807812500000001
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,5,4.800625000000001,4.835937500000001
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,0,4.77,4.805312499999999
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,1,4.798125,4.8334375
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,2,4.82625,4.8615625
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,3,4.854375,4.8896875
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,4,4.8825,4.9178125
+.\data\Testaudio\Test audio (1).wav,4.86,4.96,ð,a,0,4.86,4.8953125
+.\data\Testaudio\Test audio (1).wav,4.86,4.96,ð,a,1,4.8881250000000005,4.9234375
+.\data\Testaudio\Test audio (1).wav,4.86,4.96,ð,a,2,4.916250000000001,4.9515625000000005
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,0,4.96,4.9953125
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,1,4.988125,5.0234375
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,2,5.01625,5.0515625
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,3,5.0443750000000005,5.0796875
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,4,5.072500000000001,5.1078125000000005
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,0,5.04,5.0753125
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,1,5.068125,5.1034375
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,2,5.09625,5.1315625
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,3,5.124375000000001,5.1596875
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,4,5.152500000000001,5.187812500000001
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,5,5.180625000000001,5.215937500000001
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,0,5.12,5.1553125
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,1,5.148125,5.1834375
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,2,5.1762500000000005,5.2115625
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,3,5.204375000000001,5.2396875000000005
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,4,5.232500000000001,5.267812500000001
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,5,5.260625000000001,5.295937500000001
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,6,5.288750000000001,5.324062500000001
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,0,5.24,5.2753125
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,1,5.268125,5.3034375
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,2,5.296250000000001,5.3315625
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,3,5.324375000000001,5.359687500000001
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,4,5.352500000000001,5.387812500000001
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,5,5.380625000000001,5.415937500000001
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,0,5.34,5.3753125
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,1,5.368125,5.4034375
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,2,5.39625,5.4315625
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,3,5.424375,5.4596875
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,4,5.452500000000001,5.4878125
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,5,5.480625000000001,5.515937500000001
+.\data\Testaudio\Test audio (1).wav,5.52,5.63,a,b,0,5.52,5.555312499999999
+.\data\Testaudio\Test audio (1).wav,5.52,5.63,a,b,1,5.548125,5.5834375
+.\data\Testaudio\Test audio (1).wav,5.52,5.63,a,b,2,5.57625,5.6115625
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,0,5.56,5.5953124999999995
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,1,5.588125,5.6234375
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,2,5.61625,5.6515625
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,3,5.644375,5.6796875
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,4,5.6725,5.7078125
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,5,5.7006250000000005,5.7359375
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,6,5.728750000000001,5.7640625000000005
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,0,5.63,5.6653125
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,1,5.658125,5.6934375
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,2,5.68625,5.7215625
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,3,5.714375,5.7496875
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,4,5.742500000000001,5.7778125000000005
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,5,5.770625000000001,5.805937500000001
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,6,5.798750000000001,5.834062500000001
+.\data\Testaudio\Test audio (1).wav,5.84,5.92,ð,a,0,5.84,5.8753125
+.\data\Testaudio\Test audio (1).wav,5.84,5.92,ð,a,1,5.868125,5.9034375
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,0,5.92,5.9553125
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,1,5.948125,5.9834375
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,2,5.97625,6.0115625
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,3,6.0043750000000005,6.0396875
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,4,6.032500000000001,6.0678125000000005
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,0,6.0,6.0353125
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,1,6.028125,6.0634375
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,2,6.05625,6.0915625
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,3,6.0843750000000005,6.1196875
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,4,6.112500000000001,6.147812500000001
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,5,6.140625000000001,6.175937500000001
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,0,6.07,6.1053125
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,1,6.0981250000000005,6.1334375
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,2,6.126250000000001,6.1615625000000005
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,3,6.154375000000001,6.189687500000001
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,4,6.182500000000001,6.217812500000001
+.\data\Testaudio\Test audio (1).wav,3.01,3.08,ð,a,0,3.01,3.0453124999999996
+.\data\Testaudio\Test audio (1).wav,3.01,3.08,ð,a,1,3.038125,3.0734375
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,0,3.08,3.1153125
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,1,3.1081250000000002,3.1434375
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,2,3.1362500000000004,3.1715625000000003
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,3,3.1643750000000006,3.1996875000000005
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,4,3.192500000000001,3.2278125000000006
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,5,3.220625000000001,3.255937500000001
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,6,3.248750000000001,3.284062500000001
+.\data\Testaudio\Test audio (1).wav,3.08,3.32,ç,uː,7,3.2768750000000013,3.312187500000001
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,0,3.16,3.1953125
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,1,3.1881250000000003,3.2234375
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,2,3.2162500000000005,3.2515625000000004
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,3,3.2443750000000007,3.2796875000000005
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,4,3.272500000000001,3.3078125000000007
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,5,3.300625000000001,3.335937500000001
+.\data\Testaudio\Test audio (1).wav,3.16,3.38,uː,m,6,3.328750000000001,3.364062500000001
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,0,3.38,3.4153124999999998
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,1,3.408125,3.4434375
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,2,3.4362500000000002,3.4715625
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,3,3.4643750000000004,3.4996875000000003
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,4,3.4925000000000006,3.5278125000000005
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,5,3.520625000000001,3.5559375000000006
+.\data\Testaudio\Test audio (1).wav,3.38,3.6,ɑ,fʲ,6,3.548750000000001,3.584062500000001
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,0,3.46,3.4953125
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,1,3.488125,3.5234375
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,2,3.5162500000000003,3.5515625
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,3,3.5443750000000005,3.5796875000000004
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,4,3.5725000000000007,3.6078125000000005
+.\data\Testaudio\Test audio (1).wav,3.46,3.64,fʲ,ɪ,5,3.600625000000001,3.6359375000000007
+.\data\Testaudio\Test audio (1).wav,3.6,3.7,ɪ,s,0,3.6,3.6353125
+.\data\Testaudio\Test audio (1).wav,3.6,3.7,ɪ,s,1,3.6281250000000003,3.6634375
+.\data\Testaudio\Test audio (1).wav,3.6,3.7,ɪ,s,2,3.6562500000000004,3.6915625000000003
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,0,3.7,3.7353125
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,1,3.7281250000000004,3.7634375
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,2,3.7562500000000005,3.7915625000000004
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,3,3.7843750000000007,3.8196875000000006
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,4,3.812500000000001,3.8478125000000007
+.\data\Testaudio\Test audio (1).wav,3.7,3.89,a,d,5,3.840625000000001,3.875937500000001
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,0,3.89,3.9253125
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,1,3.9181250000000003,3.9534375
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,2,3.9462500000000005,3.9815625000000003
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,3,3.9743750000000007,4.009687500000001
+.\data\Testaudio\Test audio (1).wav,3.89,4.04,n,a,4,4.0025,4.0378125
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,0,3.93,3.9653125
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,1,3.9581250000000003,3.9934375
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,2,3.9862500000000005,4.021562500000001
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,3,4.014375,4.0496875
+.\data\Testaudio\Test audio (1).wav,3.93,4.08,a,t,4,4.0425,4.0778125
+.\data\Testaudio\Test audio (1).wav,4.08,4.21,ɹ,i,0,4.08,4.1153125
+.\data\Testaudio\Test audio (1).wav,4.08,4.21,ɹ,i,1,4.108125,4.1434375
+.\data\Testaudio\Test audio (1).wav,4.08,4.21,ɹ,i,2,4.13625,4.1715625
+.\data\Testaudio\Test audio (1).wav,4.08,4.21,ɹ,i,3,4.164375000000001,4.1996875000000005
+.\data\Testaudio\Test audio (1).wav,4.18,4.26,i,ʎ,0,4.18,4.2153125
+.\data\Testaudio\Test audio (1).wav,4.18,4.26,i,ʎ,1,4.208125,4.2434375
+.\data\Testaudio\Test audio (1).wav,4.21,4.34,ʎ,iː,0,4.21,4.2453125
+.\data\Testaudio\Test audio (1).wav,4.21,4.34,ʎ,iː,1,4.238125,4.2734375
+.\data\Testaudio\Test audio (1).wav,4.21,4.34,ʎ,iː,2,4.26625,4.3015625
+.\data\Testaudio\Test audio (1).wav,4.21,4.34,ʎ,iː,3,4.2943750000000005,4.3296875
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,0,4.26,4.2953125
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,1,4.288125,4.3234375
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,2,4.31625,4.3515625
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,3,4.344375,4.3796875
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,4,4.3725000000000005,4.4078125
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,5,4.400625000000001,4.4359375000000005
+.\data\Testaudio\Test audio (1).wav,4.26,4.48,iː,s,6,4.428750000000001,4.464062500000001
+.\data\Testaudio\Test audio (1).wav,4.48,4.59,a,ɲ,0,4.48,4.5153125
+.\data\Testaudio\Test audio (1).wav,4.48,4.59,a,ɲ,1,4.508125000000001,4.5434375000000005
+.\data\Testaudio\Test audio (1).wav,4.48,4.59,a,ɲ,2,4.536250000000001,4.571562500000001
+.\data\Testaudio\Test audio (1).wav,4.55,4.66,ɲ,i,0,4.55,4.5853125
+.\data\Testaudio\Test audio (1).wav,4.55,4.66,ɲ,i,1,4.578125,4.6134375
+.\data\Testaudio\Test audio (1).wav,4.55,4.66,ɲ,i,2,4.60625,4.6415625
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,0,4.66,4.6953125
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,1,4.688125,4.7234375
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,2,4.7162500000000005,4.7515625
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,3,4.744375000000001,4.7796875000000005
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,4,4.772500000000001,4.807812500000001
+.\data\Testaudio\Test audio (1).wav,4.66,4.86,f,aː,5,4.800625000000001,4.835937500000001
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,0,4.77,4.805312499999999
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,1,4.798125,4.8334375
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,2,4.82625,4.8615625
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,3,4.854375,4.8896875
+.\data\Testaudio\Test audio (1).wav,4.77,4.93,aː,ð,4,4.8825,4.9178125
+.\data\Testaudio\Test audio (1).wav,4.86,4.96,ð,a,0,4.86,4.8953125
+.\data\Testaudio\Test audio (1).wav,4.86,4.96,ð,a,1,4.8881250000000005,4.9234375
+.\data\Testaudio\Test audio (1).wav,4.86,4.96,ð,a,2,4.916250000000001,4.9515625000000005
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,0,4.96,4.9953125
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,1,4.988125,5.0234375
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,2,5.01625,5.0515625
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,3,5.0443750000000005,5.0796875
+.\data\Testaudio\Test audio (1).wav,4.96,5.12,d,ɛ,4,5.072500000000001,5.1078125000000005
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,0,5.04,5.0753125
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,1,5.068125,5.1034375
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,2,5.09625,5.1315625
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,3,5.124375000000001,5.1596875
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,4,5.152500000000001,5.187812500000001
+.\data\Testaudio\Test audio (1).wav,5.04,5.24,ɛ,tʰ,5,5.180625000000001,5.215937500000001
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,0,5.12,5.1553125
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,1,5.148125,5.1834375
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,2,5.1762500000000005,5.2115625
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,3,5.204375000000001,5.2396875000000005
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,4,5.232500000000001,5.267812500000001
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,5,5.260625000000001,5.295937500000001
+.\data\Testaudio\Test audio (1).wav,5.12,5.34,tʰ,e,6,5.288750000000001,5.324062500000001
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,0,5.24,5.2753125
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,1,5.268125,5.3034375
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,2,5.296250000000001,5.3315625
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,3,5.324375000000001,5.359687500000001
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,4,5.352500000000001,5.387812500000001
+.\data\Testaudio\Test audio (1).wav,5.24,5.44,e,ɫ,5,5.380625000000001,5.415937500000001
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,0,5.34,5.3753125
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,1,5.368125,5.4034375
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,2,5.39625,5.4315625
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,3,5.424375,5.4596875
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,4,5.452500000000001,5.4878125
+.\data\Testaudio\Test audio (1).wav,5.34,5.52,ɫ,z,5,5.480625000000001,5.515937500000001
+.\data\Testaudio\Test audio (1).wav,5.52,5.63,a,b,0,5.52,5.555312499999999
+.\data\Testaudio\Test audio (1).wav,5.52,5.63,a,b,1,5.548125,5.5834375
+.\data\Testaudio\Test audio (1).wav,5.52,5.63,a,b,2,5.57625,5.6115625
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,0,5.56,5.5953124999999995
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,1,5.588125,5.6234375
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,2,5.61625,5.6515625
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,3,5.644375,5.6796875
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,4,5.6725,5.7078125
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,5,5.7006250000000005,5.7359375
+.\data\Testaudio\Test audio (1).wav,5.56,5.77,b,aw,6,5.728750000000001,5.7640625000000005
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,0,5.63,5.6653125
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,1,5.658125,5.6934375
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,2,5.68625,5.7215625
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,3,5.714375,5.7496875
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,4,5.742500000000001,5.7778125000000005
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,5,5.770625000000001,5.805937500000001
+.\data\Testaudio\Test audio (1).wav,5.63,5.84,aw,t,6,5.798750000000001,5.834062500000001
+.\data\Testaudio\Test audio (1).wav,5.84,5.92,ð,a,0,5.84,5.8753125
+.\data\Testaudio\Test audio (1).wav,5.84,5.92,ð,a,1,5.868125,5.9034375
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,0,5.92,5.9553125
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,1,5.948125,5.9834375
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,2,5.97625,6.0115625
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,3,6.0043750000000005,6.0396875
+.\data\Testaudio\Test audio (1).wav,5.92,6.07,ɡ,ɹ,4,6.032500000000001,6.0678125000000005
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,0,6.0,6.0353125
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,1,6.028125,6.0634375
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,2,6.05625,6.0915625
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,3,6.0843750000000005,6.1196875
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,4,6.112500000000001,6.147812500000001
+.\data\Testaudio\Test audio (1).wav,6.0,6.18,ɹ,uː,5,6.140625000000001,6.175937500000001
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,0,6.07,6.1053125
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,1,6.0981250000000005,6.1334375
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,2,6.126250000000001,6.1615625000000005
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,3,6.154375000000001,6.189687500000001
+.\data\Testaudio\Test audio (1).wav,6.07,6.22,uː,p,4,6.182500000000001,6.217812500000001
+.\data\Testaudio\Test audio (10).wav,2.01,2.1,ð,a,0,2.01,2.0453124999999996
+.\data\Testaudio\Test audio (10).wav,2.01,2.1,ð,a,1,2.038125,2.0734375
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,0,2.1,2.1353125
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,1,2.1281250000000003,2.1634375
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,2,2.1562500000000004,2.1915625000000003
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,3,2.1843750000000006,2.2196875000000005
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,4,2.212500000000001,2.2478125000000007
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,5,2.240625000000001,2.275937500000001
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,0,2.17,2.2053125
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,1,2.198125,2.2334375
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,2,2.2262500000000003,2.2615625
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,3,2.2543750000000005,2.2896875000000003
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,4,2.2825000000000006,2.3178125000000005
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,5,2.310625000000001,2.3459375000000007
+.\data\Testaudio\Test audio (10).wav,2.29,2.43,dʲ,i,0,2.29,2.3253125
+.\data\Testaudio\Test audio (10).wav,2.29,2.43,dʲ,i,1,2.318125,2.3534375
+.\data\Testaudio\Test audio (10).wav,2.29,2.43,dʲ,i,2,2.3462500000000004,2.3815625000000002
+.\data\Testaudio\Test audio (10).wav,2.29,2.43,dʲ,i,3,2.3743750000000006,2.4096875000000004
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,0,2.43,2.4653125
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,1,2.4581250000000003,2.4934375
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,2,2.4862500000000005,2.5215625000000004
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,3,2.5143750000000007,2.5496875000000006
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,4,2.542500000000001,2.5778125000000007
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,5,2.570625000000001,2.605937500000001
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,6,2.5987500000000012,2.634062500000001
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,0,2.57,2.6053124999999997
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,1,2.598125,2.6334375
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,2,2.62625,2.6615625
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,3,2.6543750000000004,2.6896875000000002
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,4,2.6825000000000006,2.7178125000000004
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,0,2.65,2.6853124999999998
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,1,2.678125,2.7134375
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,2,2.7062500000000003,2.7415625
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,3,2.7343750000000004,2.7696875000000003
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,4,2.7625000000000006,2.7978125000000005
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,5,2.790625000000001,2.8259375000000007
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,6,2.818750000000001,2.854062500000001
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,0,2.72,2.7553125
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,1,2.7481250000000004,2.7834375000000002
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,2,2.7762500000000006,2.8115625000000004
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,3,2.8043750000000007,2.8396875000000006
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,4,2.832500000000001,2.8678125000000008
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,5,2.860625000000001,2.895937500000001
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,6,2.8887500000000013,2.924062500000001
+.\data\Testaudio\Test audio (10).wav,2.95,3.03,ð,a,0,2.95,2.9853125
+.\data\Testaudio\Test audio (10).wav,2.95,3.03,ð,a,1,2.9781250000000004,3.0134375
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,0,3.03,3.0653124999999997
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,1,3.058125,3.0934375
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,2,3.08625,3.1215625
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,3,3.1143750000000003,3.1496875
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,4,3.1425000000000005,3.1778125000000004
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,5,3.1706250000000007,3.2059375000000006
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,6,3.198750000000001,3.2340625000000007
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,7,3.226875000000001,3.262187500000001
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,8,3.2550000000000012,3.290312500000001
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,9,3.2831250000000014,3.3184375000000013
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,0,3.1,3.1353125
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,1,3.1281250000000003,3.1634375
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,2,3.1562500000000004,3.1915625000000003
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,3,3.1843750000000006,3.2196875000000005
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,4,3.212500000000001,3.2478125000000007
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,5,3.240625000000001,3.275937500000001
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,6,3.268750000000001,3.304062500000001
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,7,3.2968750000000013,3.332187500000001
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,8,3.3250000000000015,3.3603125000000014
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,9,3.3531250000000017,3.3884375000000015
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,10,3.381250000000002,3.4165625000000017
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,0,3.33,3.3653125
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,1,3.3581250000000002,3.3934375
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,2,3.3862500000000004,3.4215625000000003
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,3,3.4143750000000006,3.4496875000000005
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,4,3.442500000000001,3.4778125000000006
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,5,3.470625000000001,3.505937500000001
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,6,3.498750000000001,3.534062500000001
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,7,3.5268750000000013,3.562187500000001
+.\data\Testaudio\Test audio (10).wav,2.01,2.1,ð,a,0,2.01,2.0453124999999996
+.\data\Testaudio\Test audio (10).wav,2.01,2.1,ð,a,1,2.038125,2.0734375
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,0,2.1,2.1353125
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,1,2.1281250000000003,2.1634375
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,2,2.1562500000000004,2.1915625000000003
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,3,2.1843750000000006,2.2196875000000005
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,4,2.212500000000001,2.2478125000000007
+.\data\Testaudio\Test audio (10).wav,2.1,2.29,b,ɑ,5,2.240625000000001,2.275937500000001
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,0,2.17,2.2053125
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,1,2.198125,2.2334375
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,2,2.2262500000000003,2.2615625
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,3,2.2543750000000005,2.2896875000000003
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,4,2.2825000000000006,2.3178125000000005
+.\data\Testaudio\Test audio (10).wav,2.17,2.35,ɑ,dʲ,5,2.310625000000001,2.3459375000000007
+.\data\Testaudio\Test audio (10).wav,2.29,2.43,dʲ,i,0,2.29,2.3253125
+.\data\Testaudio\Test audio (10).wav,2.29,2.43,dʲ,i,1,2.318125,2.3534375
+.\data\Testaudio\Test audio (10).wav,2.29,2.43,dʲ,i,2,2.3462500000000004,2.3815625000000002
+.\data\Testaudio\Test audio (10).wav,2.29,2.43,dʲ,i,3,2.3743750000000006,2.4096875000000004
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,0,2.43,2.4653125
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,1,2.4581250000000003,2.4934375
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,2,2.4862500000000005,2.5215625000000004
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,3,2.5143750000000007,2.5496875000000006
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,4,2.542500000000001,2.5778125000000007
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,5,2.570625000000001,2.605937500000001
+.\data\Testaudio\Test audio (10).wav,2.43,2.65,f,ɒ,6,2.5987500000000012,2.634062500000001
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,0,2.57,2.6053124999999997
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,1,2.598125,2.6334375
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,2,2.62625,2.6615625
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,3,2.6543750000000004,2.6896875000000002
+.\data\Testaudio\Test audio (10).wav,2.57,2.72,ɒ,l,4,2.6825000000000006,2.7178125000000004
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,0,2.65,2.6853124999999998
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,1,2.678125,2.7134375
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,2,2.7062500000000003,2.7415625
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,3,2.7343750000000004,2.7696875000000003
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,4,2.7625000000000006,2.7978125000000005
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,5,2.790625000000001,2.8259375000000007
+.\data\Testaudio\Test audio (10).wav,2.65,2.87,l,əw,6,2.818750000000001,2.854062500000001
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,0,2.72,2.7553125
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,1,2.7481250000000004,2.7834375000000002
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,2,2.7762500000000006,2.8115625000000004
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,3,2.8043750000000007,2.8396875000000006
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,4,2.832500000000001,2.8678125000000008
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,5,2.860625000000001,2.895937500000001
+.\data\Testaudio\Test audio (10).wav,2.72,2.95,əw,z,6,2.8887500000000013,2.924062500000001
+.\data\Testaudio\Test audio (10).wav,2.95,3.03,ð,a,0,2.95,2.9853125
+.\data\Testaudio\Test audio (10).wav,2.95,3.03,ð,a,1,2.9781250000000004,3.0134375
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,0,3.03,3.0653124999999997
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,1,3.058125,3.0934375
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,2,3.08625,3.1215625
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,3,3.1143750000000003,3.1496875
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,4,3.1425000000000005,3.1778125000000004
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,5,3.1706250000000007,3.2059375000000006
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,6,3.198750000000001,3.2340625000000007
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,7,3.226875000000001,3.262187500000001
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,8,3.2550000000000012,3.290312500000001
+.\data\Testaudio\Test audio (10).wav,3.03,3.33,m,aj,9,3.2831250000000014,3.3184375000000013
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,0,3.1,3.1353125
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,1,3.1281250000000003,3.1634375
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,2,3.1562500000000004,3.1915625000000003
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,3,3.1843750000000006,3.2196875000000005
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,4,3.212500000000001,3.2478125000000007
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,5,3.240625000000001,3.275937500000001
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,6,3.268750000000001,3.304062500000001
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,7,3.2968750000000013,3.332187500000001
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,8,3.3250000000000015,3.3603125000000014
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,9,3.3531250000000017,3.3884375000000015
+.\data\Testaudio\Test audio (10).wav,3.1,3.43,aj,n,10,3.381250000000002,3.4165625000000017
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,0,3.33,3.3653125
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,1,3.3581250000000002,3.3934375
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,2,3.3862500000000004,3.4215625000000003
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,3,3.4143750000000006,3.4496875000000005
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,4,3.442500000000001,3.4778125000000006
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,5,3.470625000000001,3.505937500000001
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,6,3.498750000000001,3.534062500000001
+.\data\Testaudio\Test audio (10).wav,3.33,3.57,n,d,7,3.5268750000000013,3.562187500000001
+.\data\Testaudio\Test audio (2).wav,0.0,0.1,i,n,0,0.0,0.0353125
+.\data\Testaudio\Test audio (2).wav,0.0,0.1,i,n,1,0.028125,0.0634375
+.\data\Testaudio\Test audio (2).wav,0.0,0.1,i,n,2,0.05625,0.09156249999999999
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,0,0.1,0.1353125
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,1,0.12812500000000002,0.1634375
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,2,0.15625000000000003,0.19156250000000002
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,3,0.18437500000000004,0.21968750000000004
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,4,0.21250000000000005,0.24781250000000005
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,5,0.24062500000000006,0.27593750000000006
+.\data\Testaudio\Test audio (2).wav,0.19,0.33,a,k,0,0.19,0.2253125
+.\data\Testaudio\Test audio (2).wav,0.19,0.33,a,k,1,0.218125,0.2534375
+.\data\Testaudio\Test audio (2).wav,0.19,0.33,a,k,2,0.24625000000000002,0.28156250000000005
+.\data\Testaudio\Test audio (2).wav,0.19,0.33,a,k,3,0.27437500000000004,0.3096875
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,0,0.3,0.3353125
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,1,0.328125,0.36343749999999997
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,2,0.35625,0.39156250000000004
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,3,0.384375,0.4196875
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,4,0.41250000000000003,0.44781250000000006
+.\data\Testaudio\Test audio (2).wav,0.45,0.57,i,t,0,0.45,0.48531250000000004
+.\data\Testaudio\Test audio (2).wav,0.45,0.57,i,t,1,0.478125,0.5134375
+.\data\Testaudio\Test audio (2).wav,0.45,0.57,i,t,2,0.50625,0.5415625
+.\data\Testaudio\Test audio (2).wav,0.45,0.57,i,t,3,0.5343749999999999,0.5696874999999999
+.\data\Testaudio\Test audio (2).wav,0.57,0.67,i,z,0,0.57,0.6053124999999999
+.\data\Testaudio\Test audio (2).wav,0.57,0.67,i,z,1,0.5981249999999999,0.6334374999999999
+.\data\Testaudio\Test audio (2).wav,0.57,0.67,i,z,2,0.6262499999999999,0.6615624999999998
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,0,0.67,0.7053125
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,1,0.698125,0.7334375
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,2,0.72625,0.7615624999999999
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,3,0.7543749999999999,0.7896874999999999
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,4,0.7824999999999999,0.8178124999999998
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,0,0.76,0.7953125
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,1,0.788125,0.8234374999999999
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,2,0.8162499999999999,0.8515624999999999
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,3,0.8443749999999999,0.8796874999999998
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,4,0.8724999999999998,0.9078124999999998
+.\data\Testaudio\Test audio (2).wav,0.83,0.94,p,ʎ,0,0.83,0.8653124999999999
+.\data\Testaudio\Test audio (2).wav,0.83,0.94,p,ʎ,1,0.8581249999999999,0.8934374999999999
+.\data\Testaudio\Test audio (2).wav,0.83,0.94,p,ʎ,2,0.8862499999999999,0.9215624999999998
+.\data\Testaudio\Test audio (2).wav,0.91,0.97,ʎ,i,0,0.91,0.9453125
+.\data\Testaudio\Test audio (2).wav,0.97,1.11,ɐ,m,0,0.97,1.0053125
+.\data\Testaudio\Test audio (2).wav,0.97,1.11,ɐ,m,1,0.9981249999999999,1.0334375
+.\data\Testaudio\Test audio (2).wav,0.97,1.11,ɐ,m,2,1.0262499999999999,1.0615625
+.\data\Testaudio\Test audio (2).wav,0.97,1.11,ɐ,m,3,1.0543749999999998,1.0896875
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,0,1.05,1.0853125000000001
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,1,1.078125,1.1134375
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,2,1.10625,1.1415625
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,3,1.134375,1.1696875
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,4,1.1624999999999999,1.1978125
+.\data\Testaudio\Test audio (2).wav,1.11,1.25,p,l,0,1.11,1.1453125000000002
+.\data\Testaudio\Test audio (2).wav,1.11,1.25,p,l,1,1.138125,1.1734375000000001
+.\data\Testaudio\Test audio (2).wav,1.11,1.25,p,l,2,1.16625,1.2015625
+.\data\Testaudio\Test audio (2).wav,1.11,1.25,p,l,3,1.194375,1.2296875
+.\data\Testaudio\Test audio (2).wav,1.21,1.28,l,ɛ,0,1.21,1.2453125
+.\data\Testaudio\Test audio (2).wav,1.21,1.28,l,ɛ,1,1.238125,1.2734375
+.\data\Testaudio\Test audio (2).wav,1.25,1.34,ɛ,z,0,1.25,1.2853125
+.\data\Testaudio\Test audio (2).wav,1.25,1.34,ɛ,z,1,1.278125,1.3134375
+.\data\Testaudio\Test audio (2).wav,1.28,1.37,z,ə,0,1.28,1.3153125
+.\data\Testaudio\Test audio (2).wav,1.28,1.37,z,ə,1,1.308125,1.3434375
+.\data\Testaudio\Test audio (2).wav,1.34,1.43,ə,n,0,1.34,1.3753125000000002
+.\data\Testaudio\Test audio (2).wav,1.34,1.43,ə,n,1,1.368125,1.4034375000000001
+.\data\Testaudio\Test audio (2).wav,1.37,1.49362,n,t,0,1.37,1.4053125000000002
+.\data\Testaudio\Test audio (2).wav,1.37,1.49362,n,t,1,1.398125,1.4334375000000001
+.\data\Testaudio\Test audio (2).wav,1.37,1.49362,n,t,2,1.42625,1.4615625
+.\data\Testaudio\Test audio (2).wav,1.37,1.49362,n,t,3,1.454375,1.4896875
+.\data\Testaudio\Test audio (2).wav,0.0,0.1,i,n,0,0.0,0.0353125
+.\data\Testaudio\Test audio (2).wav,0.0,0.1,i,n,1,0.028125,0.0634375
+.\data\Testaudio\Test audio (2).wav,0.0,0.1,i,n,2,0.05625,0.09156249999999999
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,0,0.1,0.1353125
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,1,0.12812500000000002,0.1634375
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,2,0.15625000000000003,0.19156250000000002
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,3,0.18437500000000004,0.21968750000000004
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,4,0.21250000000000005,0.24781250000000005
+.\data\Testaudio\Test audio (2).wav,0.1,0.3,f,a,5,0.24062500000000006,0.27593750000000006
+.\data\Testaudio\Test audio (2).wav,0.19,0.33,a,k,0,0.19,0.2253125
+.\data\Testaudio\Test audio (2).wav,0.19,0.33,a,k,1,0.218125,0.2534375
+.\data\Testaudio\Test audio (2).wav,0.19,0.33,a,k,2,0.24625000000000002,0.28156250000000005
+.\data\Testaudio\Test audio (2).wav,0.19,0.33,a,k,3,0.27437500000000004,0.3096875
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,0,0.3,0.3353125
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,1,0.328125,0.36343749999999997
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,2,0.35625,0.39156250000000004
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,3,0.384375,0.4196875
+.\data\Testaudio\Test audio (2).wav,0.3,0.45,k,t,4,0.41250000000000003,0.44781250000000006
+.\data\Testaudio\Test audio (2).wav,0.45,0.57,i,t,0,0.45,0.48531250000000004
+.\data\Testaudio\Test audio (2).wav,0.45,0.57,i,t,1,0.478125,0.5134375
+.\data\Testaudio\Test audio (2).wav,0.45,0.57,i,t,2,0.50625,0.5415625
+.\data\Testaudio\Test audio (2).wav,0.45,0.57,i,t,3,0.5343749999999999,0.5696874999999999
+.\data\Testaudio\Test audio (2).wav,0.57,0.67,i,z,0,0.57,0.6053124999999999
+.\data\Testaudio\Test audio (2).wav,0.57,0.67,i,z,1,0.5981249999999999,0.6334374999999999
+.\data\Testaudio\Test audio (2).wav,0.57,0.67,i,z,2,0.6262499999999999,0.6615624999999998
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,0,0.67,0.7053125
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,1,0.698125,0.7334375
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,2,0.72625,0.7615624999999999
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,3,0.7543749999999999,0.7896874999999999
+.\data\Testaudio\Test audio (2).wav,0.67,0.83,dʲ,iː,4,0.7824999999999999,0.8178124999999998
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,0,0.76,0.7953125
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,1,0.788125,0.8234374999999999
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,2,0.8162499999999999,0.8515624999999999
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,3,0.8443749999999999,0.8796874999999998
+.\data\Testaudio\Test audio (2).wav,0.76,0.91,iː,p,4,0.8724999999999998,0.9078124999999998
+.\data\Testaudio\Test audio (2).wav,0.83,0.94,p,ʎ,0,0.83,0.8653124999999999
+.\data\Testaudio\Test audio (2).wav,0.83,0.94,p,ʎ,1,0.8581249999999999,0.8934374999999999
+.\data\Testaudio\Test audio (2).wav,0.83,0.94,p,ʎ,2,0.8862499999999999,0.9215624999999998
+.\data\Testaudio\Test audio (2).wav,0.91,0.97,ʎ,i,0,0.91,0.9453125
+.\data\Testaudio\Test audio (2).wav,0.97,1.11,ɐ,m,0,0.97,1.0053125
+.\data\Testaudio\Test audio (2).wav,0.97,1.11,ɐ,m,1,0.9981249999999999,1.0334375
+.\data\Testaudio\Test audio (2).wav,0.97,1.11,ɐ,m,2,1.0262499999999999,1.0615625
+.\data\Testaudio\Test audio (2).wav,0.97,1.11,ɐ,m,3,1.0543749999999998,1.0896875
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,0,1.05,1.0853125000000001
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,1,1.078125,1.1134375
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,2,1.10625,1.1415625
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,3,1.134375,1.1696875
+.\data\Testaudio\Test audio (2).wav,1.05,1.21,m,p,4,1.1624999999999999,1.1978125
+.\data\Testaudio\Test audio (2).wav,1.11,1.25,p,l,0,1.11,1.1453125000000002
+.\data\Testaudio\Test audio (2).wav,1.11,1.25,p,l,1,1.138125,1.1734375000000001
+.\data\Testaudio\Test audio (2).wav,1.11,1.25,p,l,2,1.16625,1.2015625
+.\data\Testaudio\Test audio (2).wav,1.11,1.25,p,l,3,1.194375,1.2296875
+.\data\Testaudio\Test audio (2).wav,1.21,1.28,l,ɛ,0,1.21,1.2453125
+.\data\Testaudio\Test audio (2).wav,1.21,1.28,l,ɛ,1,1.238125,1.2734375
+.\data\Testaudio\Test audio (2).wav,1.25,1.34,ɛ,z,0,1.25,1.2853125
+.\data\Testaudio\Test audio (2).wav,1.25,1.34,ɛ,z,1,1.278125,1.3134375
+.\data\Testaudio\Test audio (2).wav,1.28,1.37,z,ə,0,1.28,1.3153125
+.\data\Testaudio\Test audio (2).wav,1.28,1.37,z,ə,1,1.308125,1.3434375
+.\data\Testaudio\Test audio (2).wav,1.34,1.43,ə,n,0,1.34,1.3753125000000002
+.\data\Testaudio\Test audio (2).wav,1.34,1.43,ə,n,1,1.368125,1.4034375000000001
+.\data\Testaudio\Test audio (2).wav,1.37,1.49362,n,t,0,1.37,1.4053125000000002
+.\data\Testaudio\Test audio (2).wav,1.37,1.49362,n,t,1,1.398125,1.4334375000000001
+.\data\Testaudio\Test audio (2).wav,1.37,1.49362,n,t,2,1.42625,1.4615625
+.\data\Testaudio\Test audio (2).wav,1.37,1.49362,n,t,3,1.454375,1.4896875
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,0,1.36,1.3953125000000002
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,1,1.388125,1.4234375000000001
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,2,1.41625,1.4515625
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,3,1.444375,1.4796875
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,4,1.4725,1.5078125
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,0,1.45,1.4853125
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,1,1.478125,1.5134375
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,2,1.5062499999999999,1.5415625
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,3,1.5343749999999998,1.5696875
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,4,1.5624999999999998,1.5978124999999999
+.\data\Testaudio\Test audio (3).wav,1.53,1.64,d,a,0,1.53,1.5653125
+.\data\Testaudio\Test audio (3).wav,1.53,1.64,d,a,1,1.558125,1.5934375
+.\data\Testaudio\Test audio (3).wav,1.53,1.64,d,a,2,1.58625,1.6215625
+.\data\Testaudio\Test audio (3).wav,1.61,1.7,a,n,0,1.61,1.6453125000000002
+.\data\Testaudio\Test audio (3).wav,1.61,1.7,a,n,1,1.638125,1.6734375000000001
+.\data\Testaudio\Test audio (3).wav,1.64,1.73,n,t,0,1.64,1.6753125
+.\data\Testaudio\Test audio (3).wav,1.64,1.73,n,t,1,1.6681249999999999,1.7034375
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,0,1.73,1.7653125
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,1,1.758125,1.7934375
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,2,1.78625,1.8215625
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,3,1.8143749999999998,1.8496875
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,4,1.8424999999999998,1.8778124999999999
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,5,1.8706249999999998,1.9059374999999998
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,6,1.8987499999999997,1.9340624999999998
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,0,1.78,1.8153125
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,1,1.808125,1.8434375
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,2,1.83625,1.8715625
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,3,1.864375,1.8996875
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,4,1.8924999999999998,1.9278125
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,5,1.9206249999999998,1.9559374999999999
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,6,1.9487499999999998,1.9840624999999998
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,7,1.9768749999999997,2.0121874999999996
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,8,2.005,2.0403124999999998
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,0,2.15,2.1853124999999998
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,1,2.178125,2.2134375
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,2,2.2062500000000003,2.2415625
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,3,2.2343750000000004,2.2696875000000003
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,4,2.2625000000000006,2.2978125000000005
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,5,2.290625000000001,2.3259375000000007
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,0,2.22,2.2553125
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,1,2.2481250000000004,2.2834375000000002
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,2,2.2762500000000006,2.3115625000000004
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,3,2.3043750000000007,2.3396875000000006
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,4,2.332500000000001,2.3678125000000008
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,5,2.360625000000001,2.395937500000001
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,6,2.3887500000000013,2.424062500000001
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,7,2.4168750000000014,2.4521875000000013
+.\data\Testaudio\Test audio (3).wav,2.48,2.56,d̪,ɪ,0,2.48,2.5153125
+.\data\Testaudio\Test audio (3).wav,2.48,2.56,d̪,ɪ,1,2.508125,2.5434375
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,0,2.51,2.5453124999999996
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,1,2.538125,2.5734375
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,2,2.56625,2.6015625
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,3,2.5943750000000003,2.6296875
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,4,2.6225000000000005,2.6578125000000004
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,0,2.72,2.7553125
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,1,2.7481250000000004,2.7834375000000002
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,2,2.7762500000000006,2.8115625000000004
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,3,2.8043750000000007,2.8396875000000006
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,4,2.832500000000001,2.8678125000000008
+.\data\Testaudio\Test audio (3).wav,2.88,2.96,ð,a,0,2.88,2.9153124999999998
+.\data\Testaudio\Test audio (3).wav,2.88,2.96,ð,a,1,2.908125,2.9434375
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,0,2.96,2.9953125
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,1,2.988125,3.0234375
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,2,3.0162500000000003,3.0515625
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,3,3.0443750000000005,3.0796875000000004
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,4,3.0725000000000007,3.1078125000000005
+.\data\Testaudio\Test audio (3).wav,3.04,3.17,ɪ,dʲ,0,3.04,3.0753125
+.\data\Testaudio\Test audio (3).wav,3.04,3.17,ɪ,dʲ,1,3.068125,3.1034375
+.\data\Testaudio\Test audio (3).wav,3.04,3.17,ɪ,dʲ,2,3.0962500000000004,3.1315625000000002
+.\data\Testaudio\Test audio (3).wav,3.04,3.17,ɪ,dʲ,3,3.1243750000000006,3.1596875000000004
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,0,3.11,3.1453124999999997
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,1,3.138125,3.1734375
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,2,3.1662500000000002,3.2015625
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,3,3.1943750000000004,3.2296875000000003
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,4,3.2225000000000006,3.2578125000000004
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,5,3.2506250000000008,3.2859375000000006
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,0,3.17,3.2053125
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,1,3.198125,3.2334375
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,2,3.2262500000000003,3.2615625
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,3,3.2543750000000005,3.2896875000000003
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,4,3.2825000000000006,3.3178125000000005
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,5,3.310625000000001,3.3459375000000007
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,6,3.338750000000001,3.374062500000001
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,7,3.366875000000001,3.402187500000001
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,8,3.3950000000000014,3.430312500000001
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,0,1.36,1.3953125000000002
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,1,1.388125,1.4234375000000001
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,2,1.41625,1.4515625
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,3,1.444375,1.4796875
+.\data\Testaudio\Test audio (3).wav,1.36,1.53,dʲ,i,4,1.4725,1.5078125
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,0,1.45,1.4853125
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,1,1.478125,1.5134375
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,2,1.5062499999999999,1.5415625
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,3,1.5343749999999998,1.5696875
+.\data\Testaudio\Test audio (3).wav,1.45,1.61,i,d,4,1.5624999999999998,1.5978124999999999
+.\data\Testaudio\Test audio (3).wav,1.53,1.64,d,a,0,1.53,1.5653125
+.\data\Testaudio\Test audio (3).wav,1.53,1.64,d,a,1,1.558125,1.5934375
+.\data\Testaudio\Test audio (3).wav,1.53,1.64,d,a,2,1.58625,1.6215625
+.\data\Testaudio\Test audio (3).wav,1.61,1.7,a,n,0,1.61,1.6453125000000002
+.\data\Testaudio\Test audio (3).wav,1.61,1.7,a,n,1,1.638125,1.6734375000000001
+.\data\Testaudio\Test audio (3).wav,1.64,1.73,n,t,0,1.64,1.6753125
+.\data\Testaudio\Test audio (3).wav,1.64,1.73,n,t,1,1.6681249999999999,1.7034375
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,0,1.73,1.7653125
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,1,1.758125,1.7934375
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,2,1.78625,1.8215625
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,3,1.8143749999999998,1.8496875
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,4,1.8424999999999998,1.8778124999999999
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,5,1.8706249999999998,1.9059374999999998
+.\data\Testaudio\Test audio (3).wav,1.73,1.94,ɲ,iː,6,1.8987499999999997,1.9340624999999998
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,0,1.78,1.8153125
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,1,1.808125,1.8434375
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,2,1.83625,1.8715625
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,3,1.864375,1.8996875
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,4,1.8924999999999998,1.9278125
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,5,1.9206249999999998,1.9559374999999999
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,6,1.9487499999999998,1.9840624999999998
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,7,1.9768749999999997,2.0121874999999996
+.\data\Testaudio\Test audio (3).wav,1.78,2.06,iː,d,8,2.005,2.0403124999999998
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,0,2.15,2.1853124999999998
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,1,2.178125,2.2134375
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,2,2.2062500000000003,2.2415625
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,3,2.2343750000000004,2.2696875000000003
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,4,2.2625000000000006,2.2978125000000005
+.\data\Testaudio\Test audio (3).wav,2.15,2.35,ʋ,ɒ,5,2.290625000000001,2.3259375000000007
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,0,2.22,2.2553125
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,1,2.2481250000000004,2.2834375000000002
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,2,2.2762500000000006,2.3115625000000004
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,3,2.3043750000000007,2.3396875000000006
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,4,2.332500000000001,2.3678125000000008
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,5,2.360625000000001,2.395937500000001
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,6,2.3887500000000013,2.424062500000001
+.\data\Testaudio\Test audio (3).wav,2.22,2.48,ɒ,tʃ,7,2.4168750000000014,2.4521875000000013
+.\data\Testaudio\Test audio (3).wav,2.48,2.56,d̪,ɪ,0,2.48,2.5153125
+.\data\Testaudio\Test audio (3).wav,2.48,2.56,d̪,ɪ,1,2.508125,2.5434375
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,0,2.51,2.5453124999999996
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,1,2.538125,2.5734375
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,2,2.56625,2.6015625
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,3,2.5943750000000003,2.6296875
+.\data\Testaudio\Test audio (3).wav,2.51,2.67,ɪ,s,4,2.6225000000000005,2.6578125000000004
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,0,2.72,2.7553125
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,1,2.7481250000000004,2.7834375000000002
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,2,2.7762500000000006,2.8115625000000004
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,3,2.8043750000000007,2.8396875000000006
+.\data\Testaudio\Test audio (3).wav,2.72,2.88,a,n,4,2.832500000000001,2.8678125000000008
+.\data\Testaudio\Test audio (3).wav,2.88,2.96,ð,a,0,2.88,2.9153124999999998
+.\data\Testaudio\Test audio (3).wav,2.88,2.96,ð,a,1,2.908125,2.9434375
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,0,2.96,2.9953125
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,1,2.988125,3.0234375
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,2,3.0162500000000003,3.0515625
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,3,3.0443750000000005,3.0796875000000004
+.\data\Testaudio\Test audio (3).wav,2.96,3.11,v,ɪ,4,3.0725000000000007,3.1078125000000005
+.\data\Testaudio\Test audio (3).wav,3.04,3.17,ɪ,dʲ,0,3.04,3.0753125
+.\data\Testaudio\Test audio (3).wav,3.04,3.17,ɪ,dʲ,1,3.068125,3.1034375
+.\data\Testaudio\Test audio (3).wav,3.04,3.17,ɪ,dʲ,2,3.0962500000000004,3.1315625000000002
+.\data\Testaudio\Test audio (3).wav,3.04,3.17,ɪ,dʲ,3,3.1243750000000006,3.1596875000000004
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,0,3.11,3.1453124999999997
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,1,3.138125,3.1734375
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,2,3.1662500000000002,3.2015625
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,3,3.1943750000000004,3.2296875000000003
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,4,3.2225000000000006,3.2578125000000004
+.\data\Testaudio\Test audio (3).wav,3.11,3.29,dʲ,i,5,3.2506250000000008,3.2859375000000006
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,0,3.17,3.2053125
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,1,3.198125,3.2334375
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,2,3.2262500000000003,3.2615625
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,3,3.2543750000000005,3.2896875000000003
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,4,3.2825000000000006,3.3178125000000005
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,5,3.310625000000001,3.3459375000000007
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,6,3.338750000000001,3.374062500000001
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,7,3.366875000000001,3.402187500000001
+.\data\Testaudio\Test audio (3).wav,3.17,3.45,i,əw,8,3.3950000000000014,3.430312500000001
+.\data\Testaudio\Test audio (4).wav,1.89,1.95,ð,a,0,1.89,1.9253125
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,0,3.01,3.0453124999999996
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,1,3.038125,3.0734375
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,2,3.06625,3.1015625
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,3,3.0943750000000003,3.1296875
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,4,3.1225000000000005,3.1578125000000004
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,5,3.1506250000000007,3.1859375000000005
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,6,3.178750000000001,3.2140625000000007
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,7,3.206875000000001,3.242187500000001
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,8,3.235000000000001,3.270312500000001
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,9,3.2631250000000014,3.2984375000000012
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,0,3.02,3.0553125
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,1,3.048125,3.0834375
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,2,3.0762500000000004,3.1115625000000002
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,3,3.1043750000000006,3.1396875000000004
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,4,3.1325000000000007,3.1678125000000006
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,5,3.160625000000001,3.1959375000000008
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,6,3.188750000000001,3.224062500000001
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,7,3.2168750000000013,3.252187500000001
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,8,3.2450000000000014,3.2803125000000013
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,9,3.2731250000000016,3.3084375000000015
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,10,3.301250000000002,3.3365625000000017
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,0,3.36,3.3953124999999997
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,1,3.388125,3.4234375
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,2,3.4162500000000002,3.4515625
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,3,3.4443750000000004,3.4796875000000003
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,4,3.4725000000000006,3.5078125000000004
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,5,3.5006250000000008,3.5359375000000006
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,6,3.528750000000001,3.564062500000001
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,0,3.44,3.4753125
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,1,3.468125,3.5034375
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,2,3.4962500000000003,3.5315625
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,3,3.5243750000000005,3.5596875000000003
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,4,3.5525000000000007,3.5878125000000005
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,5,3.580625000000001,3.6159375000000007
+.\data\Testaudio\Test audio (4).wav,3.58,3.69,ɪ,s,0,3.58,3.6153125
+.\data\Testaudio\Test audio (4).wav,3.58,3.69,ɪ,s,1,3.6081250000000002,3.6434375
+.\data\Testaudio\Test audio (4).wav,3.58,3.69,ɪ,s,2,3.6362500000000004,3.6715625000000003
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,0,3.72,3.7553125
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,1,3.7481250000000004,3.7834375000000002
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,2,3.7762500000000006,3.8115625000000004
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,3,3.8043750000000007,3.8396875000000006
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,4,3.832500000000001,3.8678125000000008
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,0,3.87,3.9053125
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,1,3.8981250000000003,3.9334375
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,2,3.9262500000000005,3.9615625000000003
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,3,3.9543750000000006,3.9896875000000005
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,4,3.982500000000001,4.017812500000001
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,0,3.91,3.9453125
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,1,3.9381250000000003,3.9734375
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,2,3.9662500000000005,4.0015625
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,3,3.9943750000000007,4.0296875000000005
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,4,4.022500000000001,4.057812500000001
+.\data\Testaudio\Test audio (4).wav,4.06,4.19,ɹ,i,0,4.06,4.0953124999999995
+.\data\Testaudio\Test audio (4).wav,4.06,4.19,ɹ,i,1,4.088125,4.1234375
+.\data\Testaudio\Test audio (4).wav,4.06,4.19,ɹ,i,2,4.11625,4.1515625
+.\data\Testaudio\Test audio (4).wav,4.06,4.19,ɹ,i,3,4.144375,4.1796875
+.\data\Testaudio\Test audio (4).wav,4.16,4.23,i,ʎ,0,4.16,4.1953125
+.\data\Testaudio\Test audio (4).wav,4.16,4.23,i,ʎ,1,4.188125,4.2234375
+.\data\Testaudio\Test audio (4).wav,4.19,4.32,ʎ,iː,0,4.19,4.2253125
+.\data\Testaudio\Test audio (4).wav,4.19,4.32,ʎ,iː,1,4.218125000000001,4.2534375
+.\data\Testaudio\Test audio (4).wav,4.19,4.32,ʎ,iː,2,4.246250000000001,4.281562500000001
+.\data\Testaudio\Test audio (4).wav,4.19,4.32,ʎ,iː,3,4.274375000000001,4.309687500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,0,4.23,4.2653125
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,1,4.258125000000001,4.2934375000000005
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,2,4.286250000000001,4.321562500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,3,4.314375000000001,4.349687500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,4,4.342500000000001,4.377812500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,5,4.370625000000001,4.405937500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,6,4.3987500000000015,4.434062500000001
+.\data\Testaudio\Test audio (4).wav,4.45,4.57,a,ɲ,0,4.45,4.4853125
+.\data\Testaudio\Test audio (4).wav,4.45,4.57,a,ɲ,1,4.478125,4.5134375
+.\data\Testaudio\Test audio (4).wav,4.45,4.57,a,ɲ,2,4.5062500000000005,4.5415625
+.\data\Testaudio\Test audio (4).wav,4.45,4.57,a,ɲ,3,4.534375000000001,4.569687500000001
+.\data\Testaudio\Test audio (4).wav,4.53,4.65,ɲ,i,0,4.53,4.5653125
+.\data\Testaudio\Test audio (4).wav,4.53,4.65,ɲ,i,1,4.558125,4.5934375
+.\data\Testaudio\Test audio (4).wav,4.53,4.65,ɲ,i,2,4.586250000000001,4.6215625000000005
+.\data\Testaudio\Test audio (4).wav,4.53,4.65,ɲ,i,3,4.614375000000001,4.649687500000001
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,0,4.65,4.6853125
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,1,4.6781250000000005,4.7134375
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,2,4.706250000000001,4.741562500000001
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,3,4.734375000000001,4.769687500000001
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,4,4.762500000000001,4.797812500000001
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,5,4.790625000000001,4.825937500000001
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,0,4.74,4.7753125
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,1,4.768125,4.8034375
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,2,4.796250000000001,4.8315625
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,3,4.824375000000001,4.859687500000001
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,4,4.852500000000001,4.887812500000001
+.\data\Testaudio\Test audio (4).wav,4.84,4.95,ð,a,0,4.84,4.8753125
+.\data\Testaudio\Test audio (4).wav,4.84,4.95,ð,a,1,4.868125,4.9034375
+.\data\Testaudio\Test audio (4).wav,4.84,4.95,ð,a,2,4.89625,4.9315625
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,0,4.95,4.9853125
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,1,4.978125,5.0134375
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,2,5.0062500000000005,5.0415625
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,3,5.034375000000001,5.069687500000001
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,4,5.062500000000001,5.097812500000001
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,0,5.01,5.0453125
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,1,5.038125,5.0734375
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,2,5.06625,5.1015625
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,3,5.094375,5.1296875
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,4,5.1225000000000005,5.1578125
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,5,5.150625000000001,5.1859375000000005
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,6,5.178750000000001,5.214062500000001
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,0,5.1,5.1353124999999995
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,1,5.128125,5.1634375
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,2,5.15625,5.1915625
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,3,5.184375,5.2196875
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,4,5.2125,5.2478125
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,5,5.2406250000000005,5.2759375
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,6,5.268750000000001,5.304062500000001
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,0,5.22,5.2553125
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,1,5.248125,5.2834375
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,2,5.27625,5.3115625
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,3,5.304375,5.3396875
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,4,5.3325000000000005,5.3678125
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,5,5.360625000000001,5.3959375000000005
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,0,5.31,5.3453124999999995
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,1,5.338125,5.3734375
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,2,5.36625,5.4015625
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,3,5.394375,5.4296875
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,4,5.4225,5.4578125
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,5,5.4506250000000005,5.4859375
+.\data\Testaudio\Test audio (4).wav,5.5,5.61,a,b,0,5.5,5.5353125
+.\data\Testaudio\Test audio (4).wav,5.5,5.61,a,b,1,5.528125,5.5634375
+.\data\Testaudio\Test audio (4).wav,5.5,5.61,a,b,2,5.55625,5.5915625
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,0,5.53,5.5653125
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,1,5.558125,5.5934375
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,2,5.586250000000001,5.6215625000000005
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,3,5.614375000000001,5.649687500000001
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,4,5.642500000000001,5.677812500000001
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,5,5.670625000000001,5.705937500000001
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,6,5.698750000000001,5.734062500000001
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,7,5.7268750000000015,5.762187500000001
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,0,5.61,5.6453125
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,1,5.6381250000000005,5.6734375
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,2,5.666250000000001,5.7015625000000005
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,3,5.694375000000001,5.729687500000001
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,4,5.722500000000001,5.757812500000001
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,5,5.750625000000001,5.785937500000001
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,6,5.778750000000001,5.814062500000001
+.\data\Testaudio\Test audio (4).wav,5.82,5.9,ð,a,0,5.82,5.8553125
+.\data\Testaudio\Test audio (4).wav,5.82,5.9,ð,a,1,5.8481250000000005,5.8834375
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,0,5.9,5.9353125
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,1,5.9281250000000005,5.9634375
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,2,5.956250000000001,5.991562500000001
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,3,5.984375000000001,6.019687500000001
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,4,6.012500000000001,6.047812500000001
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,0,5.98,6.0153125
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,1,6.008125000000001,6.0434375000000005
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,2,6.036250000000001,6.071562500000001
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,3,6.064375000000001,6.099687500000001
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,4,6.092500000000001,6.127812500000001
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,0,6.05,6.0853125
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,1,6.078125,6.1134375
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,2,6.10625,6.1415625
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,3,6.134375,6.1696875
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,4,6.1625000000000005,6.1978125
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,5,6.190625000000001,6.225937500000001
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,6,6.218750000000001,6.254062500000001
+.\data\Testaudio\Test audio (4).wav,1.89,1.95,ð,a,0,1.89,1.9253125
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,0,3.01,3.0453124999999996
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,1,3.038125,3.0734375
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,2,3.06625,3.1015625
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,3,3.0943750000000003,3.1296875
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,4,3.1225000000000005,3.1578125000000004
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,5,3.1506250000000007,3.1859375000000005
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,6,3.178750000000001,3.2140625000000007
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,7,3.206875000000001,3.242187500000001
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,8,3.235000000000001,3.270312500000001
+.\data\Testaudio\Test audio (4).wav,3.01,3.3,ç,uː,9,3.2631250000000014,3.2984375000000012
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,0,3.02,3.0553125
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,1,3.048125,3.0834375
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,2,3.0762500000000004,3.1115625000000002
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,3,3.1043750000000006,3.1396875000000004
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,4,3.1325000000000007,3.1678125000000006
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,5,3.160625000000001,3.1959375000000008
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,6,3.188750000000001,3.224062500000001
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,7,3.2168750000000013,3.252187500000001
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,8,3.2450000000000014,3.2803125000000013
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,9,3.2731250000000016,3.3084375000000015
+.\data\Testaudio\Test audio (4).wav,3.02,3.36,uː,m,10,3.301250000000002,3.3365625000000017
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,0,3.36,3.3953124999999997
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,1,3.388125,3.4234375
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,2,3.4162500000000002,3.4515625
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,3,3.4443750000000004,3.4796875000000003
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,4,3.4725000000000006,3.5078125000000004
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,5,3.5006250000000008,3.5359375000000006
+.\data\Testaudio\Test audio (4).wav,3.36,3.58,ɑ,fʲ,6,3.528750000000001,3.564062500000001
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,0,3.44,3.4753125
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,1,3.468125,3.5034375
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,2,3.4962500000000003,3.5315625
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,3,3.5243750000000005,3.5596875000000003
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,4,3.5525000000000007,3.5878125000000005
+.\data\Testaudio\Test audio (4).wav,3.44,3.63,fʲ,ɪ,5,3.580625000000001,3.6159375000000007
+.\data\Testaudio\Test audio (4).wav,3.58,3.69,ɪ,s,0,3.58,3.6153125
+.\data\Testaudio\Test audio (4).wav,3.58,3.69,ɪ,s,1,3.6081250000000002,3.6434375
+.\data\Testaudio\Test audio (4).wav,3.58,3.69,ɪ,s,2,3.6362500000000004,3.6715625000000003
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,0,3.72,3.7553125
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,1,3.7481250000000004,3.7834375000000002
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,2,3.7762500000000006,3.8115625000000004
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,3,3.8043750000000007,3.8396875000000006
+.\data\Testaudio\Test audio (4).wav,3.72,3.87,a,d,4,3.832500000000001,3.8678125000000008
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,0,3.87,3.9053125
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,1,3.8981250000000003,3.9334375
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,2,3.9262500000000005,3.9615625000000003
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,3,3.9543750000000006,3.9896875000000005
+.\data\Testaudio\Test audio (4).wav,3.87,4.02,n,a,4,3.982500000000001,4.017812500000001
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,0,3.91,3.9453125
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,1,3.9381250000000003,3.9734375
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,2,3.9662500000000005,4.0015625
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,3,3.9943750000000007,4.0296875000000005
+.\data\Testaudio\Test audio (4).wav,3.91,4.06,a,t,4,4.022500000000001,4.057812500000001
+.\data\Testaudio\Test audio (4).wav,4.06,4.19,ɹ,i,0,4.06,4.0953124999999995
+.\data\Testaudio\Test audio (4).wav,4.06,4.19,ɹ,i,1,4.088125,4.1234375
+.\data\Testaudio\Test audio (4).wav,4.06,4.19,ɹ,i,2,4.11625,4.1515625
+.\data\Testaudio\Test audio (4).wav,4.06,4.19,ɹ,i,3,4.144375,4.1796875
+.\data\Testaudio\Test audio (4).wav,4.16,4.23,i,ʎ,0,4.16,4.1953125
+.\data\Testaudio\Test audio (4).wav,4.16,4.23,i,ʎ,1,4.188125,4.2234375
+.\data\Testaudio\Test audio (4).wav,4.19,4.32,ʎ,iː,0,4.19,4.2253125
+.\data\Testaudio\Test audio (4).wav,4.19,4.32,ʎ,iː,1,4.218125000000001,4.2534375
+.\data\Testaudio\Test audio (4).wav,4.19,4.32,ʎ,iː,2,4.246250000000001,4.281562500000001
+.\data\Testaudio\Test audio (4).wav,4.19,4.32,ʎ,iː,3,4.274375000000001,4.309687500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,0,4.23,4.2653125
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,1,4.258125000000001,4.2934375000000005
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,2,4.286250000000001,4.321562500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,3,4.314375000000001,4.349687500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,4,4.342500000000001,4.377812500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,5,4.370625000000001,4.405937500000001
+.\data\Testaudio\Test audio (4).wav,4.23,4.45,iː,s,6,4.3987500000000015,4.434062500000001
+.\data\Testaudio\Test audio (4).wav,4.45,4.57,a,ɲ,0,4.45,4.4853125
+.\data\Testaudio\Test audio (4).wav,4.45,4.57,a,ɲ,1,4.478125,4.5134375
+.\data\Testaudio\Test audio (4).wav,4.45,4.57,a,ɲ,2,4.5062500000000005,4.5415625
+.\data\Testaudio\Test audio (4).wav,4.45,4.57,a,ɲ,3,4.534375000000001,4.569687500000001
+.\data\Testaudio\Test audio (4).wav,4.53,4.65,ɲ,i,0,4.53,4.5653125
+.\data\Testaudio\Test audio (4).wav,4.53,4.65,ɲ,i,1,4.558125,4.5934375
+.\data\Testaudio\Test audio (4).wav,4.53,4.65,ɲ,i,2,4.586250000000001,4.6215625000000005
+.\data\Testaudio\Test audio (4).wav,4.53,4.65,ɲ,i,3,4.614375000000001,4.649687500000001
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,0,4.65,4.6853125
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,1,4.6781250000000005,4.7134375
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,2,4.706250000000001,4.741562500000001
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,3,4.734375000000001,4.769687500000001
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,4,4.762500000000001,4.797812500000001
+.\data\Testaudio\Test audio (4).wav,4.65,4.84,f,aː,5,4.790625000000001,4.825937500000001
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,0,4.74,4.7753125
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,1,4.768125,4.8034375
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,2,4.796250000000001,4.8315625
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,3,4.824375000000001,4.859687500000001
+.\data\Testaudio\Test audio (4).wav,4.74,4.91,aː,ð,4,4.852500000000001,4.887812500000001
+.\data\Testaudio\Test audio (4).wav,4.84,4.95,ð,a,0,4.84,4.8753125
+.\data\Testaudio\Test audio (4).wav,4.84,4.95,ð,a,1,4.868125,4.9034375
+.\data\Testaudio\Test audio (4).wav,4.84,4.95,ð,a,2,4.89625,4.9315625
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,0,4.95,4.9853125
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,1,4.978125,5.0134375
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,2,5.0062500000000005,5.0415625
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,3,5.034375000000001,5.069687500000001
+.\data\Testaudio\Test audio (4).wav,4.95,5.1,d,ɛ,4,5.062500000000001,5.097812500000001
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,0,5.01,5.0453125
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,1,5.038125,5.0734375
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,2,5.06625,5.1015625
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,3,5.094375,5.1296875
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,4,5.1225000000000005,5.1578125
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,5,5.150625000000001,5.1859375000000005
+.\data\Testaudio\Test audio (4).wav,5.01,5.22,ɛ,tʰ,6,5.178750000000001,5.214062500000001
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,0,5.1,5.1353124999999995
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,1,5.128125,5.1634375
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,2,5.15625,5.1915625
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,3,5.184375,5.2196875
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,4,5.2125,5.2478125
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,5,5.2406250000000005,5.2759375
+.\data\Testaudio\Test audio (4).wav,5.1,5.31,tʰ,e,6,5.268750000000001,5.304062500000001
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,0,5.22,5.2553125
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,1,5.248125,5.2834375
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,2,5.27625,5.3115625
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,3,5.304375,5.3396875
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,4,5.3325000000000005,5.3678125
+.\data\Testaudio\Test audio (4).wav,5.22,5.42,e,ɫ,5,5.360625000000001,5.3959375000000005
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,0,5.31,5.3453124999999995
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,1,5.338125,5.3734375
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,2,5.36625,5.4015625
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,3,5.394375,5.4296875
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,4,5.4225,5.4578125
+.\data\Testaudio\Test audio (4).wav,5.31,5.5,ɫ,z,5,5.4506250000000005,5.4859375
+.\data\Testaudio\Test audio (4).wav,5.5,5.61,a,b,0,5.5,5.5353125
+.\data\Testaudio\Test audio (4).wav,5.5,5.61,a,b,1,5.528125,5.5634375
+.\data\Testaudio\Test audio (4).wav,5.5,5.61,a,b,2,5.55625,5.5915625
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,0,5.53,5.5653125
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,1,5.558125,5.5934375
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,2,5.586250000000001,5.6215625000000005
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,3,5.614375000000001,5.649687500000001
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,4,5.642500000000001,5.677812500000001
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,5,5.670625000000001,5.705937500000001
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,6,5.698750000000001,5.734062500000001
+.\data\Testaudio\Test audio (4).wav,5.53,5.77,b,aw,7,5.7268750000000015,5.762187500000001
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,0,5.61,5.6453125
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,1,5.6381250000000005,5.6734375
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,2,5.666250000000001,5.7015625000000005
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,3,5.694375000000001,5.729687500000001
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,4,5.722500000000001,5.757812500000001
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,5,5.750625000000001,5.785937500000001
+.\data\Testaudio\Test audio (4).wav,5.61,5.82,aw,t,6,5.778750000000001,5.814062500000001
+.\data\Testaudio\Test audio (4).wav,5.82,5.9,ð,a,0,5.82,5.8553125
+.\data\Testaudio\Test audio (4).wav,5.82,5.9,ð,a,1,5.8481250000000005,5.8834375
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,0,5.9,5.9353125
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,1,5.9281250000000005,5.9634375
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,2,5.956250000000001,5.991562500000001
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,3,5.984375000000001,6.019687500000001
+.\data\Testaudio\Test audio (4).wav,5.9,6.05,ɡ,ɹ,4,6.012500000000001,6.047812500000001
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,0,5.98,6.0153125
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,1,6.008125000000001,6.0434375000000005
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,2,6.036250000000001,6.071562500000001
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,3,6.064375000000001,6.099687500000001
+.\data\Testaudio\Test audio (4).wav,5.98,6.15,ɹ,uː,4,6.092500000000001,6.127812500000001
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,0,6.05,6.0853125
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,1,6.078125,6.1134375
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,2,6.10625,6.1415625
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,3,6.134375,6.1696875
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,4,6.1625000000000005,6.1978125
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,5,6.190625000000001,6.225937500000001
+.\data\Testaudio\Test audio (4).wav,6.05,6.28,uː,p,6,6.218750000000001,6.254062500000001
+.\data\Testaudio\Test audio (5).wav,1.55,1.64,ʋ,ɒ,0,1.55,1.5853125000000001
+.\data\Testaudio\Test audio (5).wav,1.55,1.64,ʋ,ɒ,1,1.578125,1.6134375
+.\data\Testaudio\Test audio (5).wav,1.58,1.7,ɒ,z,0,1.58,1.6153125000000002
+.\data\Testaudio\Test audio (5).wav,1.58,1.7,ɒ,z,1,1.608125,1.6434375
+.\data\Testaudio\Test audio (5).wav,1.58,1.7,ɒ,z,2,1.63625,1.6715625
+.\data\Testaudio\Test audio (5).wav,1.58,1.7,ɒ,z,3,1.664375,1.6996875
+.\data\Testaudio\Test audio (5).wav,1.7,1.83,ɹ,ɛ,0,1.7,1.7353125
+.\data\Testaudio\Test audio (5).wav,1.7,1.83,ɹ,ɛ,1,1.728125,1.7634375
+.\data\Testaudio\Test audio (5).wav,1.7,1.83,ɹ,ɛ,2,1.7562499999999999,1.7915625
+.\data\Testaudio\Test audio (5).wav,1.7,1.83,ɹ,ɛ,3,1.7843749999999998,1.8196875
+.\data\Testaudio\Test audio (5).wav,1.74,1.88,ɛ,dʲ,0,1.74,1.7753125
+.\data\Testaudio\Test audio (5).wav,1.74,1.88,ɛ,dʲ,1,1.768125,1.8034375
+.\data\Testaudio\Test audio (5).wav,1.74,1.88,ɛ,dʲ,2,1.79625,1.8315625
+.\data\Testaudio\Test audio (5).wav,1.74,1.88,ɛ,dʲ,3,1.8243749999999999,1.8596875
+.\data\Testaudio\Test audio (5).wav,1.83,1.96,dʲ,i,0,1.83,1.8653125000000002
+.\data\Testaudio\Test audio (5).wav,1.83,1.96,dʲ,i,1,1.858125,1.8934375
+.\data\Testaudio\Test audio (5).wav,1.83,1.96,dʲ,i,2,1.88625,1.9215625
+.\data\Testaudio\Test audio (5).wav,1.83,1.96,dʲ,i,3,1.914375,1.9496875
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,0,2.07,2.1053124999999997
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,1,2.098125,2.1334375
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,2,2.12625,2.1615625
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,3,2.1543750000000004,2.1896875000000002
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,4,2.1825000000000006,2.2178125000000004
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,5,2.2106250000000007,2.2459375000000006
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,6,2.238750000000001,2.2740625000000008
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,7,2.266875000000001,2.302187500000001
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,0,2.19,2.2253125
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,1,2.218125,2.2534375
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,2,2.2462500000000003,2.2815625
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,3,2.2743750000000005,2.3096875000000003
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,4,2.3025000000000007,2.3378125000000005
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,5,2.330625000000001,2.3659375000000007
+.\data\Testaudio\Test audio (5).wav,2.38,2.48,ð,a,0,2.38,2.4153124999999998
+.\data\Testaudio\Test audio (5).wav,2.38,2.48,ð,a,1,2.408125,2.4434375
+.\data\Testaudio\Test audio (5).wav,2.38,2.48,ð,a,2,2.4362500000000002,2.4715625
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,0,2.48,2.5153125
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,1,2.508125,2.5434375
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,2,2.5362500000000003,2.5715625
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,3,2.5643750000000005,2.5996875000000004
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,4,2.5925000000000007,2.6278125000000006
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,0,2.82,2.8553124999999997
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,1,2.848125,2.8834375
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,2,2.87625,2.9115625
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,3,2.9043750000000004,2.9396875000000002
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,4,2.9325000000000006,2.9678125000000004
+.\data\Testaudio\Test audio (5).wav,2.9,3.04,əw,t,0,2.9,2.9353124999999998
+.\data\Testaudio\Test audio (5).wav,2.9,3.04,əw,t,1,2.928125,2.9634375
+.\data\Testaudio\Test audio (5).wav,2.9,3.04,əw,t,2,2.9562500000000003,2.9915625
+.\data\Testaudio\Test audio (5).wav,2.9,3.04,əw,t,3,2.9843750000000004,3.0196875000000003
+.\data\Testaudio\Test audio (5).wav,3.04,3.12,ð,a,0,3.04,3.0753125
+.\data\Testaudio\Test audio (5).wav,3.04,3.12,ð,a,1,3.068125,3.1034375
+.\data\Testaudio\Test audio (5).wav,3.12,3.26,s,c,0,3.12,3.1553125
+.\data\Testaudio\Test audio (5).wav,3.12,3.26,s,c,1,3.1481250000000003,3.1834375
+.\data\Testaudio\Test audio (5).wav,3.12,3.26,s,c,2,3.1762500000000005,3.2115625000000003
+.\data\Testaudio\Test audio (5).wav,3.12,3.26,s,c,3,3.2043750000000006,3.2396875000000005
+.\data\Testaudio\Test audio (5).wav,3.2,3.3,c,ɹ,0,3.2,3.2353125
+.\data\Testaudio\Test audio (5).wav,3.2,3.3,c,ɹ,1,3.2281250000000004,3.2634375
+.\data\Testaudio\Test audio (5).wav,3.2,3.3,c,ɹ,2,3.2562500000000005,3.2915625000000004
+.\data\Testaudio\Test audio (5).wav,3.26,3.35,ɹ,iː,0,3.26,3.2953124999999996
+.\data\Testaudio\Test audio (5).wav,3.26,3.35,ɹ,iː,1,3.288125,3.3234375
+.\data\Testaudio\Test audio (5).wav,3.3,3.44,iː,m,0,3.3,3.3353124999999997
+.\data\Testaudio\Test audio (5).wav,3.3,3.44,iː,m,1,3.328125,3.3634375
+.\data\Testaudio\Test audio (5).wav,3.3,3.44,iː,m,2,3.35625,3.3915625
+.\data\Testaudio\Test audio (5).wav,3.3,3.44,iː,m,3,3.3843750000000004,3.4196875
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,0,3.35,3.3853125
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,1,3.3781250000000003,3.4134375
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,2,3.4062500000000004,3.4415625000000003
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,3,3.4343750000000006,3.4696875000000005
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,4,3.462500000000001,3.4978125000000007
+.\data\Testaudio\Test audio (5).wav,3.44,3.55,p,l,0,3.44,3.4753125
+.\data\Testaudio\Test audio (5).wav,3.44,3.55,p,l,1,3.468125,3.5034375
+.\data\Testaudio\Test audio (5).wav,3.44,3.55,p,l,2,3.4962500000000003,3.5315625
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,0,3.51,3.5453124999999996
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,1,3.538125,3.5734375
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,2,3.56625,3.6015625
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,3,3.5943750000000003,3.6296875
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,4,3.6225000000000005,3.6578125000000004
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,5,3.6506250000000007,3.6859375000000005
+.\data\Testaudio\Test audio (5).wav,1.55,1.64,ʋ,ɒ,0,1.55,1.5853125000000001
+.\data\Testaudio\Test audio (5).wav,1.55,1.64,ʋ,ɒ,1,1.578125,1.6134375
+.\data\Testaudio\Test audio (5).wav,1.58,1.7,ɒ,z,0,1.58,1.6153125000000002
+.\data\Testaudio\Test audio (5).wav,1.58,1.7,ɒ,z,1,1.608125,1.6434375
+.\data\Testaudio\Test audio (5).wav,1.58,1.7,ɒ,z,2,1.63625,1.6715625
+.\data\Testaudio\Test audio (5).wav,1.58,1.7,ɒ,z,3,1.664375,1.6996875
+.\data\Testaudio\Test audio (5).wav,1.7,1.83,ɹ,ɛ,0,1.7,1.7353125
+.\data\Testaudio\Test audio (5).wav,1.7,1.83,ɹ,ɛ,1,1.728125,1.7634375
+.\data\Testaudio\Test audio (5).wav,1.7,1.83,ɹ,ɛ,2,1.7562499999999999,1.7915625
+.\data\Testaudio\Test audio (5).wav,1.7,1.83,ɹ,ɛ,3,1.7843749999999998,1.8196875
+.\data\Testaudio\Test audio (5).wav,1.74,1.88,ɛ,dʲ,0,1.74,1.7753125
+.\data\Testaudio\Test audio (5).wav,1.74,1.88,ɛ,dʲ,1,1.768125,1.8034375
+.\data\Testaudio\Test audio (5).wav,1.74,1.88,ɛ,dʲ,2,1.79625,1.8315625
+.\data\Testaudio\Test audio (5).wav,1.74,1.88,ɛ,dʲ,3,1.8243749999999999,1.8596875
+.\data\Testaudio\Test audio (5).wav,1.83,1.96,dʲ,i,0,1.83,1.8653125000000002
+.\data\Testaudio\Test audio (5).wav,1.83,1.96,dʲ,i,1,1.858125,1.8934375
+.\data\Testaudio\Test audio (5).wav,1.83,1.96,dʲ,i,2,1.88625,1.9215625
+.\data\Testaudio\Test audio (5).wav,1.83,1.96,dʲ,i,3,1.914375,1.9496875
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,0,2.07,2.1053124999999997
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,1,2.098125,2.1334375
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,2,2.12625,2.1615625
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,3,2.1543750000000004,2.1896875000000002
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,4,2.1825000000000006,2.2178125000000004
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,5,2.2106250000000007,2.2459375000000006
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,6,2.238750000000001,2.2740625000000008
+.\data\Testaudio\Test audio (5).wav,2.07,2.32,ʃ,e,7,2.266875000000001,2.302187500000001
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,0,2.19,2.2253125
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,1,2.218125,2.2534375
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,2,2.2462500000000003,2.2815625
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,3,2.2743750000000005,2.3096875000000003
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,4,2.3025000000000007,2.3378125000000005
+.\data\Testaudio\Test audio (5).wav,2.19,2.38,e,p,5,2.330625000000001,2.3659375000000007
+.\data\Testaudio\Test audio (5).wav,2.38,2.48,ð,a,0,2.38,2.4153124999999998
+.\data\Testaudio\Test audio (5).wav,2.38,2.48,ð,a,1,2.408125,2.4434375
+.\data\Testaudio\Test audio (5).wav,2.38,2.48,ð,a,2,2.4362500000000002,2.4715625
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,0,2.48,2.5153125
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,1,2.508125,2.5434375
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,2,2.5362500000000003,2.5715625
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,3,2.5643750000000005,2.5996875000000004
+.\data\Testaudio\Test audio (5).wav,2.48,2.64,d,ej,4,2.5925000000000007,2.6278125000000006
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,0,2.82,2.8553124999999997
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,1,2.848125,2.8834375
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,2,2.87625,2.9115625
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,3,2.9043750000000004,2.9396875000000002
+.\data\Testaudio\Test audio (5).wav,2.82,2.99,ɹ,əw,4,2.9325000000000006,2.9678125000000004
+.\data\Testaudio\Test audio (5).wav,2.9,3.04,əw,t,0,2.9,2.9353124999999998
+.\data\Testaudio\Test audio (5).wav,2.9,3.04,əw,t,1,2.928125,2.9634375
+.\data\Testaudio\Test audio (5).wav,2.9,3.04,əw,t,2,2.9562500000000003,2.9915625
+.\data\Testaudio\Test audio (5).wav,2.9,3.04,əw,t,3,2.9843750000000004,3.0196875000000003
+.\data\Testaudio\Test audio (5).wav,3.04,3.12,ð,a,0,3.04,3.0753125
+.\data\Testaudio\Test audio (5).wav,3.04,3.12,ð,a,1,3.068125,3.1034375
+.\data\Testaudio\Test audio (5).wav,3.12,3.26,s,c,0,3.12,3.1553125
+.\data\Testaudio\Test audio (5).wav,3.12,3.26,s,c,1,3.1481250000000003,3.1834375
+.\data\Testaudio\Test audio (5).wav,3.12,3.26,s,c,2,3.1762500000000005,3.2115625000000003
+.\data\Testaudio\Test audio (5).wav,3.12,3.26,s,c,3,3.2043750000000006,3.2396875000000005
+.\data\Testaudio\Test audio (5).wav,3.2,3.3,c,ɹ,0,3.2,3.2353125
+.\data\Testaudio\Test audio (5).wav,3.2,3.3,c,ɹ,1,3.2281250000000004,3.2634375
+.\data\Testaudio\Test audio (5).wav,3.2,3.3,c,ɹ,2,3.2562500000000005,3.2915625000000004
+.\data\Testaudio\Test audio (5).wav,3.26,3.35,ɹ,iː,0,3.26,3.2953124999999996
+.\data\Testaudio\Test audio (5).wav,3.26,3.35,ɹ,iː,1,3.288125,3.3234375
+.\data\Testaudio\Test audio (5).wav,3.3,3.44,iː,m,0,3.3,3.3353124999999997
+.\data\Testaudio\Test audio (5).wav,3.3,3.44,iː,m,1,3.328125,3.3634375
+.\data\Testaudio\Test audio (5).wav,3.3,3.44,iː,m,2,3.35625,3.3915625
+.\data\Testaudio\Test audio (5).wav,3.3,3.44,iː,m,3,3.3843750000000004,3.4196875
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,0,3.35,3.3853125
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,1,3.3781250000000003,3.4134375
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,2,3.4062500000000004,3.4415625000000003
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,3,3.4343750000000006,3.4696875000000005
+.\data\Testaudio\Test audio (5).wav,3.35,3.51,m,p,4,3.462500000000001,3.4978125000000007
+.\data\Testaudio\Test audio (5).wav,3.44,3.55,p,l,0,3.44,3.4753125
+.\data\Testaudio\Test audio (5).wav,3.44,3.55,p,l,1,3.468125,3.5034375
+.\data\Testaudio\Test audio (5).wav,3.44,3.55,p,l,2,3.4962500000000003,3.5315625
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,0,3.51,3.5453124999999996
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,1,3.538125,3.5734375
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,2,3.56625,3.6015625
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,3,3.5943750000000003,3.6296875
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,4,3.6225000000000005,3.6578125000000004
+.\data\Testaudio\Test audio (5).wav,3.51,3.71,l,ej,5,3.6506250000000007,3.6859375000000005
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,0,1.35,1.3853125000000002
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,1,1.378125,1.4134375000000001
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,2,1.40625,1.4415625
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,3,1.434375,1.4696875
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,4,1.4625,1.4978125
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,0,1.44,1.4753125
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,1,1.468125,1.5034375
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,2,1.4962499999999999,1.5315625
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,3,1.5243749999999998,1.5596875
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,4,1.5524999999999998,1.5878124999999998
+.\data\Testaudio\Test audio (6).wav,1.51,1.62,d,a,0,1.51,1.5453125
+.\data\Testaudio\Test audio (6).wav,1.51,1.62,d,a,1,1.538125,1.5734375
+.\data\Testaudio\Test audio (6).wav,1.51,1.62,d,a,2,1.56625,1.6015625
+.\data\Testaudio\Test audio (6).wav,1.59,1.67,a,n,0,1.59,1.6253125000000002
+.\data\Testaudio\Test audio (6).wav,1.59,1.67,a,n,1,1.618125,1.6534375000000001
+.\data\Testaudio\Test audio (6).wav,1.62,1.7,n,t,0,1.62,1.6553125000000002
+.\data\Testaudio\Test audio (6).wav,1.62,1.7,n,t,1,1.648125,1.6834375000000001
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,0,1.7,1.7353125
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,1,1.728125,1.7634375
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,2,1.7562499999999999,1.7915625
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,3,1.7843749999999998,1.8196875
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,4,1.8124999999999998,1.8478124999999999
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,5,1.8406249999999997,1.8759374999999998
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,6,1.8687499999999997,1.9040624999999998
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,0,1.76,1.7953125
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,1,1.788125,1.8234375
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,2,1.81625,1.8515625
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,3,1.8443749999999999,1.8796875
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,4,1.8724999999999998,1.9078125
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,5,1.9006249999999998,1.9359374999999999
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,6,1.9287499999999997,1.9640624999999998
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,7,1.9568749999999997,1.9921874999999998
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,8,1.9849999999999997,2.0203124999999997
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,0,2.13,2.1653124999999998
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,1,2.158125,2.1934375
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,2,2.1862500000000002,2.2215625
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,3,2.2143750000000004,2.2496875000000003
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,4,2.2425000000000006,2.2778125000000005
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,5,2.270625000000001,2.3059375000000006
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,6,2.298750000000001,2.334062500000001
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,0,2.19,2.2253125
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,1,2.218125,2.2534375
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,2,2.2462500000000003,2.2815625
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,3,2.2743750000000005,2.3096875000000003
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,4,2.3025000000000007,2.3378125000000005
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,5,2.330625000000001,2.3659375000000007
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,6,2.358750000000001,2.394062500000001
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,7,2.386875000000001,2.422187500000001
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,8,2.4150000000000014,2.4503125000000012
+.\data\Testaudio\Test audio (6).wav,2.46,2.56,d̪,ɪ,0,2.46,2.4953125
+.\data\Testaudio\Test audio (6).wav,2.46,2.56,d̪,ɪ,1,2.488125,2.5234375
+.\data\Testaudio\Test audio (6).wav,2.46,2.56,d̪,ɪ,2,2.5162500000000003,2.5515625
+.\data\Testaudio\Test audio (6).wav,2.5,2.64,ɪ,s,0,2.5,2.5353125
+.\data\Testaudio\Test audio (6).wav,2.5,2.64,ɪ,s,1,2.528125,2.5634375
+.\data\Testaudio\Test audio (6).wav,2.5,2.64,ɪ,s,2,2.5562500000000004,2.5915625
+.\data\Testaudio\Test audio (6).wav,2.5,2.64,ɪ,s,3,2.5843750000000005,2.6196875000000004
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,0,2.64,2.6753125
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,1,2.6681250000000003,2.7034375
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,2,2.6962500000000005,2.7315625000000003
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,3,2.7243750000000007,2.7596875000000005
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,4,2.752500000000001,2.7878125000000007
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,5,2.780625000000001,2.815937500000001
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,6,2.808750000000001,2.844062500000001
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,7,2.8368750000000014,2.8721875000000012
+.\data\Testaudio\Test audio (6).wav,2.88,2.96,ð,a,0,2.88,2.9153124999999998
+.\data\Testaudio\Test audio (6).wav,2.88,2.96,ð,a,1,2.908125,2.9434375
+.\data\Testaudio\Test audio (6).wav,2.96,3.1,v,ɪ,0,2.96,2.9953125
+.\data\Testaudio\Test audio (6).wav,2.96,3.1,v,ɪ,1,2.988125,3.0234375
+.\data\Testaudio\Test audio (6).wav,2.96,3.1,v,ɪ,2,3.0162500000000003,3.0515625
+.\data\Testaudio\Test audio (6).wav,2.96,3.1,v,ɪ,3,3.0443750000000005,3.0796875000000004
+.\data\Testaudio\Test audio (6).wav,3.03,3.16,ɪ,dʲ,0,3.03,3.0653124999999997
+.\data\Testaudio\Test audio (6).wav,3.03,3.16,ɪ,dʲ,1,3.058125,3.0934375
+.\data\Testaudio\Test audio (6).wav,3.03,3.16,ɪ,dʲ,2,3.08625,3.1215625
+.\data\Testaudio\Test audio (6).wav,3.03,3.16,ɪ,dʲ,3,3.1143750000000003,3.1496875
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,0,3.1,3.1353125
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,1,3.1281250000000003,3.1634375
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,2,3.1562500000000004,3.1915625000000003
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,3,3.1843750000000006,3.2196875000000005
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,4,3.212500000000001,3.2478125000000007
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,0,3.16,3.1953125
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,1,3.1881250000000003,3.2234375
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,2,3.2162500000000005,3.2515625000000004
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,3,3.2443750000000007,3.2796875000000005
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,4,3.272500000000001,3.3078125000000007
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,5,3.300625000000001,3.335937500000001
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,6,3.328750000000001,3.364062500000001
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,7,3.3568750000000014,3.3921875000000012
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,8,3.3850000000000016,3.4203125000000014
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,9,3.4131250000000017,3.4484375000000016
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,0,1.35,1.3853125000000002
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,1,1.378125,1.4134375000000001
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,2,1.40625,1.4415625
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,3,1.434375,1.4696875
+.\data\Testaudio\Test audio (6).wav,1.35,1.51,dʲ,i,4,1.4625,1.4978125
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,0,1.44,1.4753125
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,1,1.468125,1.5034375
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,2,1.4962499999999999,1.5315625
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,3,1.5243749999999998,1.5596875
+.\data\Testaudio\Test audio (6).wav,1.44,1.59,i,d,4,1.5524999999999998,1.5878124999999998
+.\data\Testaudio\Test audio (6).wav,1.51,1.62,d,a,0,1.51,1.5453125
+.\data\Testaudio\Test audio (6).wav,1.51,1.62,d,a,1,1.538125,1.5734375
+.\data\Testaudio\Test audio (6).wav,1.51,1.62,d,a,2,1.56625,1.6015625
+.\data\Testaudio\Test audio (6).wav,1.59,1.67,a,n,0,1.59,1.6253125000000002
+.\data\Testaudio\Test audio (6).wav,1.59,1.67,a,n,1,1.618125,1.6534375000000001
+.\data\Testaudio\Test audio (6).wav,1.62,1.7,n,t,0,1.62,1.6553125000000002
+.\data\Testaudio\Test audio (6).wav,1.62,1.7,n,t,1,1.648125,1.6834375000000001
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,0,1.7,1.7353125
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,1,1.728125,1.7634375
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,2,1.7562499999999999,1.7915625
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,3,1.7843749999999998,1.8196875
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,4,1.8124999999999998,1.8478124999999999
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,5,1.8406249999999997,1.8759374999999998
+.\data\Testaudio\Test audio (6).wav,1.7,1.93,ɲ,iː,6,1.8687499999999997,1.9040624999999998
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,0,1.76,1.7953125
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,1,1.788125,1.8234375
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,2,1.81625,1.8515625
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,3,1.8443749999999999,1.8796875
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,4,1.8724999999999998,1.9078125
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,5,1.9006249999999998,1.9359374999999999
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,6,1.9287499999999997,1.9640624999999998
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,7,1.9568749999999997,1.9921874999999998
+.\data\Testaudio\Test audio (6).wav,1.76,2.04,iː,d,8,1.9849999999999997,2.0203124999999997
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,0,2.13,2.1653124999999998
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,1,2.158125,2.1934375
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,2,2.1862500000000002,2.2215625
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,3,2.2143750000000004,2.2496875000000003
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,4,2.2425000000000006,2.2778125000000005
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,5,2.270625000000001,2.3059375000000006
+.\data\Testaudio\Test audio (6).wav,2.13,2.34,ʋ,ɒ,6,2.298750000000001,2.334062500000001
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,0,2.19,2.2253125
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,1,2.218125,2.2534375
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,2,2.2462500000000003,2.2815625
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,3,2.2743750000000005,2.3096875000000003
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,4,2.3025000000000007,2.3378125000000005
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,5,2.330625000000001,2.3659375000000007
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,6,2.358750000000001,2.394062500000001
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,7,2.386875000000001,2.422187500000001
+.\data\Testaudio\Test audio (6).wav,2.19,2.46,ɒ,tʃ,8,2.4150000000000014,2.4503125000000012
+.\data\Testaudio\Test audio (6).wav,2.46,2.56,d̪,ɪ,0,2.46,2.4953125
+.\data\Testaudio\Test audio (6).wav,2.46,2.56,d̪,ɪ,1,2.488125,2.5234375
+.\data\Testaudio\Test audio (6).wav,2.46,2.56,d̪,ɪ,2,2.5162500000000003,2.5515625
+.\data\Testaudio\Test audio (6).wav,2.5,2.64,ɪ,s,0,2.5,2.5353125
+.\data\Testaudio\Test audio (6).wav,2.5,2.64,ɪ,s,1,2.528125,2.5634375
+.\data\Testaudio\Test audio (6).wav,2.5,2.64,ɪ,s,2,2.5562500000000004,2.5915625
+.\data\Testaudio\Test audio (6).wav,2.5,2.64,ɪ,s,3,2.5843750000000005,2.6196875000000004
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,0,2.64,2.6753125
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,1,2.6681250000000003,2.7034375
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,2,2.6962500000000005,2.7315625000000003
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,3,2.7243750000000007,2.7596875000000005
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,4,2.752500000000001,2.7878125000000007
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,5,2.780625000000001,2.815937500000001
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,6,2.808750000000001,2.844062500000001
+.\data\Testaudio\Test audio (6).wav,2.64,2.88,a,n,7,2.8368750000000014,2.8721875000000012
+.\data\Testaudio\Test audio (6).wav,2.88,2.96,ð,a,0,2.88,2.9153124999999998
+.\data\Testaudio\Test audio (6).wav,2.88,2.96,ð,a,1,2.908125,2.9434375
+.\data\Testaudio\Test audio (6).wav,2.96,3.1,v,ɪ,0,2.96,2.9953125
+.\data\Testaudio\Test audio (6).wav,2.96,3.1,v,ɪ,1,2.988125,3.0234375
+.\data\Testaudio\Test audio (6).wav,2.96,3.1,v,ɪ,2,3.0162500000000003,3.0515625
+.\data\Testaudio\Test audio (6).wav,2.96,3.1,v,ɪ,3,3.0443750000000005,3.0796875000000004
+.\data\Testaudio\Test audio (6).wav,3.03,3.16,ɪ,dʲ,0,3.03,3.0653124999999997
+.\data\Testaudio\Test audio (6).wav,3.03,3.16,ɪ,dʲ,1,3.058125,3.0934375
+.\data\Testaudio\Test audio (6).wav,3.03,3.16,ɪ,dʲ,2,3.08625,3.1215625
+.\data\Testaudio\Test audio (6).wav,3.03,3.16,ɪ,dʲ,3,3.1143750000000003,3.1496875
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,0,3.1,3.1353125
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,1,3.1281250000000003,3.1634375
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,2,3.1562500000000004,3.1915625000000003
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,3,3.1843750000000006,3.2196875000000005
+.\data\Testaudio\Test audio (6).wav,3.1,3.27,dʲ,i,4,3.212500000000001,3.2478125000000007
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,0,3.16,3.1953125
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,1,3.1881250000000003,3.2234375
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,2,3.2162500000000005,3.2515625000000004
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,3,3.2443750000000007,3.2796875000000005
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,4,3.272500000000001,3.3078125000000007
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,5,3.300625000000001,3.335937500000001
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,6,3.328750000000001,3.364062500000001
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,7,3.3568750000000014,3.3921875000000012
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,8,3.3850000000000016,3.4203125000000014
+.\data\Testaudio\Test audio (6).wav,3.16,3.45,i,əw,9,3.4131250000000017,3.4484375000000016
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,0,1.01,1.0453125
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,1,1.038125,1.0734375
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,2,1.06625,1.1015625
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,3,1.0943749999999999,1.1296875
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,4,1.1224999999999998,1.1578125
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,5,1.1506249999999998,1.1859374999999999
+.\data\Testaudio\Test audio (7).wav,1.12,1.26,n,dʲ,0,1.12,1.1553125000000002
+.\data\Testaudio\Test audio (7).wav,1.12,1.26,n,dʲ,1,1.148125,1.1834375000000001
+.\data\Testaudio\Test audio (7).wav,1.12,1.26,n,dʲ,2,1.17625,1.2115625
+.\data\Testaudio\Test audio (7).wav,1.12,1.26,n,dʲ,3,1.204375,1.2396875
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,0,1.21,1.2453125
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,1,1.238125,1.2734375
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,2,1.2662499999999999,1.3015625
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,3,1.2943749999999998,1.3296875
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,4,1.3224999999999998,1.3578124999999999
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,5,1.3506249999999997,1.3859374999999998
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,0,1.26,1.2953125
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,1,1.288125,1.3234375
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,2,1.31625,1.3515625
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,3,1.3443749999999999,1.3796875
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,4,1.3724999999999998,1.4078125
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,5,1.4006249999999998,1.4359374999999999
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,0,1.44,1.4753125
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,1,1.468125,1.5034375
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,2,1.4962499999999999,1.5315625
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,3,1.5243749999999998,1.5596875
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,4,1.5524999999999998,1.5878124999999998
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,5,1.5806249999999997,1.6159374999999998
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,0,1.63,1.6653125
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,1,1.6581249999999998,1.6934375
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,2,1.6862499999999998,1.7215624999999999
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,3,1.7143749999999998,1.7496874999999998
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,4,1.7424999999999997,1.7778124999999998
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,5,1.7706249999999997,1.8059374999999998
+.\data\Testaudio\Test audio (7).wav,1.74,1.88,iː,z,0,1.74,1.7753125
+.\data\Testaudio\Test audio (7).wav,1.74,1.88,iː,z,1,1.768125,1.8034375
+.\data\Testaudio\Test audio (7).wav,1.74,1.88,iː,z,2,1.79625,1.8315625
+.\data\Testaudio\Test audio (7).wav,1.74,1.88,iː,z,3,1.8243749999999999,1.8596875
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,0,1.92,1.9553125
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,1,1.9481249999999999,1.9834375
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,2,1.9762499999999998,2.0115624999999997
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,3,2.004375,2.0396875
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,4,2.0325,2.0678125
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,5,2.0606250000000004,2.0959375000000002
+.\data\Testaudio\Test audio (7).wav,2.04,2.15,ɒ,ɹ,0,2.04,2.0753125
+.\data\Testaudio\Test audio (7).wav,2.04,2.15,ɒ,ɹ,1,2.068125,2.1034375
+.\data\Testaudio\Test audio (7).wav,2.04,2.15,ɒ,ɹ,2,2.0962500000000004,2.1315625000000002
+.\data\Testaudio\Test audio (7).wav,2.1,2.24,ɹ,tʲ,0,2.1,2.1353125
+.\data\Testaudio\Test audio (7).wav,2.1,2.24,ɹ,tʲ,1,2.1281250000000003,2.1634375
+.\data\Testaudio\Test audio (7).wav,2.1,2.24,ɹ,tʲ,2,2.1562500000000004,2.1915625000000003
+.\data\Testaudio\Test audio (7).wav,2.1,2.24,ɹ,tʲ,3,2.1843750000000006,2.2196875000000005
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,0,2.15,2.1853124999999998
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,1,2.178125,2.2134375
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,2,2.2062500000000003,2.2415625
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,3,2.2343750000000004,2.2696875000000003
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,4,2.2625000000000006,2.2978125000000005
+.\data\Testaudio\Test audio (7).wav,2.24,2.37,ɪ,dʒ,0,2.24,2.2753125
+.\data\Testaudio\Test audio (7).wav,2.24,2.37,ɪ,dʒ,1,2.2681250000000004,2.3034375000000002
+.\data\Testaudio\Test audio (7).wav,2.24,2.37,ɪ,dʒ,2,2.2962500000000006,2.3315625000000004
+.\data\Testaudio\Test audio (7).wav,2.24,2.37,ɪ,dʒ,3,2.3243750000000007,2.3596875000000006
+.\data\Testaudio\Test audio (7).wav,2.37,2.43,ɒ,v,0,2.37,2.4053125
+.\data\Testaudio\Test audio (7).wav,2.43,2.57,s,c,0,2.43,2.4653125
+.\data\Testaudio\Test audio (7).wav,2.43,2.57,s,c,1,2.4581250000000003,2.4934375
+.\data\Testaudio\Test audio (7).wav,2.43,2.57,s,c,2,2.4862500000000005,2.5215625000000004
+.\data\Testaudio\Test audio (7).wav,2.43,2.57,s,c,3,2.5143750000000007,2.5496875000000006
+.\data\Testaudio\Test audio (7).wav,2.52,2.61,c,i,0,2.52,2.5553125
+.\data\Testaudio\Test audio (7).wav,2.52,2.61,c,i,1,2.548125,2.5834375
+.\data\Testaudio\Test audio (7).wav,2.57,2.71,i,ɫ,0,2.57,2.6053124999999997
+.\data\Testaudio\Test audio (7).wav,2.57,2.71,i,ɫ,1,2.598125,2.6334375
+.\data\Testaudio\Test audio (7).wav,2.57,2.71,i,ɫ,2,2.62625,2.6615625
+.\data\Testaudio\Test audio (7).wav,2.57,2.71,i,ɫ,3,2.6543750000000004,2.6896875000000002
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,0,2.61,2.6453124999999997
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,1,2.638125,2.6734375
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,2,2.6662500000000002,2.7015625
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,3,2.6943750000000004,2.7296875000000003
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,4,2.7225000000000006,2.7578125000000004
+.\data\Testaudio\Test audio (7).wav,2.76,2.9,ʋ,ɜː,0,2.76,2.7953124999999996
+.\data\Testaudio\Test audio (7).wav,2.76,2.9,ʋ,ɜː,1,2.788125,2.8234375
+.\data\Testaudio\Test audio (7).wav,2.76,2.9,ʋ,ɜː,2,2.81625,2.8515625
+.\data\Testaudio\Test audio (7).wav,2.76,2.9,ʋ,ɜː,3,2.8443750000000003,2.8796875
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,0,2.8,2.8353124999999997
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,1,2.828125,2.8634375
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,2,2.85625,2.8915625
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,3,2.8843750000000004,2.9196875
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,4,2.9125000000000005,2.9478125000000004
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,5,2.9406250000000007,2.9759375000000006
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,0,2.9,2.9353124999999998
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,1,2.928125,2.9634375
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,2,2.9562500000000003,2.9915625
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,3,2.9843750000000004,3.0196875000000003
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,4,3.0125000000000006,3.0478125000000005
+.\data\Testaudio\Test audio (7).wav,3.0,3.13,ə,z,0,3.0,3.0353125
+.\data\Testaudio\Test audio (7).wav,3.0,3.13,ə,z,1,3.028125,3.0634375
+.\data\Testaudio\Test audio (7).wav,3.0,3.13,ə,z,2,3.0562500000000004,3.0915625
+.\data\Testaudio\Test audio (7).wav,3.0,3.13,ə,z,3,3.0843750000000005,3.1196875000000004
+.\data\Testaudio\Test audio (7).wav,3.13,3.25,a,n,0,3.13,3.1653124999999998
+.\data\Testaudio\Test audio (7).wav,3.13,3.25,a,n,1,3.158125,3.1934375
+.\data\Testaudio\Test audio (7).wav,3.13,3.25,a,n,2,3.1862500000000002,3.2215625
+.\data\Testaudio\Test audio (7).wav,3.13,3.25,a,n,3,3.2143750000000004,3.2496875000000003
+.\data\Testaudio\Test audio (7).wav,3.25,3.31,ð,a,0,3.25,3.2853125
+.\data\Testaudio\Test audio (7).wav,3.31,3.42,h,ɔ,0,3.31,3.3453125
+.\data\Testaudio\Test audio (7).wav,3.31,3.42,h,ɔ,1,3.3381250000000002,3.3734375
+.\data\Testaudio\Test audio (7).wav,3.31,3.42,h,ɔ,2,3.3662500000000004,3.4015625000000003
+.\data\Testaudio\Test audio (7).wav,3.39,3.49,ɔ,ɹ,0,3.39,3.4253125
+.\data\Testaudio\Test audio (7).wav,3.39,3.49,ɔ,ɹ,1,3.4181250000000003,3.4534375
+.\data\Testaudio\Test audio (7).wav,3.39,3.49,ɔ,ɹ,2,3.4462500000000005,3.4815625000000003
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,0,3.42,3.4553125
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,1,3.448125,3.4834375
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,2,3.4762500000000003,3.5115625
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,3,3.5043750000000005,3.5396875000000003
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,4,3.5325000000000006,3.5678125000000005
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,5,3.560625000000001,3.5959375000000007
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,6,3.588750000000001,3.624062500000001
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,0,3.49,3.5253125
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,1,3.5181250000000004,3.5534375000000002
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,2,3.5462500000000006,3.5815625000000004
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,3,3.5743750000000007,3.6096875000000006
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,4,3.602500000000001,3.637812500000001
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,5,3.630625000000001,3.665937500000001
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,6,3.6587500000000013,3.694062500000001
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,7,3.6868750000000015,3.7221875000000013
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,0,3.65,3.6853124999999998
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,1,3.678125,3.7134375
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,2,3.7062500000000003,3.7415625
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,3,3.7343750000000004,3.7696875000000003
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,4,3.7625000000000006,3.7978125000000005
+.\data\Testaudio\Test audio (7).wav,3.74,3.87,u,n,0,3.74,3.7753125
+.\data\Testaudio\Test audio (7).wav,3.74,3.87,u,n,1,3.7681250000000004,3.8034375000000002
+.\data\Testaudio\Test audio (7).wav,3.74,3.87,u,n,2,3.7962500000000006,3.8315625000000004
+.\data\Testaudio\Test audio (7).wav,3.74,3.87,u,n,3,3.8243750000000007,3.8596875000000006
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,0,1.01,1.0453125
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,1,1.038125,1.0734375
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,2,1.06625,1.1015625
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,3,1.0943749999999999,1.1296875
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,4,1.1224999999999998,1.1578125
+.\data\Testaudio\Test audio (7).wav,1.01,1.21,ɪ,n,5,1.1506249999999998,1.1859374999999999
+.\data\Testaudio\Test audio (7).wav,1.12,1.26,n,dʲ,0,1.12,1.1553125000000002
+.\data\Testaudio\Test audio (7).wav,1.12,1.26,n,dʲ,1,1.148125,1.1834375000000001
+.\data\Testaudio\Test audio (7).wav,1.12,1.26,n,dʲ,2,1.17625,1.2115625
+.\data\Testaudio\Test audio (7).wav,1.12,1.26,n,dʲ,3,1.204375,1.2396875
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,0,1.21,1.2453125
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,1,1.238125,1.2734375
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,2,1.2662499999999999,1.3015625
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,3,1.2943749999999998,1.3296875
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,4,1.3224999999999998,1.3578124999999999
+.\data\Testaudio\Test audio (7).wav,1.21,1.39,dʲ,iː,5,1.3506249999999997,1.3859374999999998
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,0,1.26,1.2953125
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,1,1.288125,1.3234375
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,2,1.31625,1.3515625
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,3,1.3443749999999999,1.3796875
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,4,1.3724999999999998,1.4078125
+.\data\Testaudio\Test audio (7).wav,1.26,1.44,iː,d,5,1.4006249999999998,1.4359374999999999
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,0,1.44,1.4753125
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,1,1.468125,1.5034375
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,2,1.4962499999999999,1.5315625
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,3,1.5243749999999998,1.5596875
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,4,1.5524999999999998,1.5878124999999998
+.\data\Testaudio\Test audio (7).wav,1.44,1.63,ç,i,5,1.5806249999999997,1.6159374999999998
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,0,1.63,1.6653125
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,1,1.6581249999999998,1.6934375
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,2,1.6862499999999998,1.7215624999999999
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,3,1.7143749999999998,1.7496874999999998
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,4,1.7424999999999997,1.7778124999999998
+.\data\Testaudio\Test audio (7).wav,1.63,1.82,s,iː,5,1.7706249999999997,1.8059374999999998
+.\data\Testaudio\Test audio (7).wav,1.74,1.88,iː,z,0,1.74,1.7753125
+.\data\Testaudio\Test audio (7).wav,1.74,1.88,iː,z,1,1.768125,1.8034375
+.\data\Testaudio\Test audio (7).wav,1.74,1.88,iː,z,2,1.79625,1.8315625
+.\data\Testaudio\Test audio (7).wav,1.74,1.88,iː,z,3,1.8243749999999999,1.8596875
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,0,1.92,1.9553125
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,1,1.9481249999999999,1.9834375
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,2,1.9762499999999998,2.0115624999999997
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,3,2.004375,2.0396875
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,4,2.0325,2.0678125
+.\data\Testaudio\Test audio (7).wav,1.92,2.1,ʃ,ɒ,5,2.0606250000000004,2.0959375000000002
+.\data\Testaudio\Test audio (7).wav,2.04,2.15,ɒ,ɹ,0,2.04,2.0753125
+.\data\Testaudio\Test audio (7).wav,2.04,2.15,ɒ,ɹ,1,2.068125,2.1034375
+.\data\Testaudio\Test audio (7).wav,2.04,2.15,ɒ,ɹ,2,2.0962500000000004,2.1315625000000002
+.\data\Testaudio\Test audio (7).wav,2.1,2.24,ɹ,tʲ,0,2.1,2.1353125
+.\data\Testaudio\Test audio (7).wav,2.1,2.24,ɹ,tʲ,1,2.1281250000000003,2.1634375
+.\data\Testaudio\Test audio (7).wav,2.1,2.24,ɹ,tʲ,2,2.1562500000000004,2.1915625000000003
+.\data\Testaudio\Test audio (7).wav,2.1,2.24,ɹ,tʲ,3,2.1843750000000006,2.2196875000000005
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,0,2.15,2.1853124999999998
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,1,2.178125,2.2134375
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,2,2.2062500000000003,2.2415625
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,3,2.2343750000000004,2.2696875000000003
+.\data\Testaudio\Test audio (7).wav,2.15,2.3,tʲ,ɪ,4,2.2625000000000006,2.2978125000000005
+.\data\Testaudio\Test audio (7).wav,2.24,2.37,ɪ,dʒ,0,2.24,2.2753125
+.\data\Testaudio\Test audio (7).wav,2.24,2.37,ɪ,dʒ,1,2.2681250000000004,2.3034375000000002
+.\data\Testaudio\Test audio (7).wav,2.24,2.37,ɪ,dʒ,2,2.2962500000000006,2.3315625000000004
+.\data\Testaudio\Test audio (7).wav,2.24,2.37,ɪ,dʒ,3,2.3243750000000007,2.3596875000000006
+.\data\Testaudio\Test audio (7).wav,2.37,2.43,ɒ,v,0,2.37,2.4053125
+.\data\Testaudio\Test audio (7).wav,2.43,2.57,s,c,0,2.43,2.4653125
+.\data\Testaudio\Test audio (7).wav,2.43,2.57,s,c,1,2.4581250000000003,2.4934375
+.\data\Testaudio\Test audio (7).wav,2.43,2.57,s,c,2,2.4862500000000005,2.5215625000000004
+.\data\Testaudio\Test audio (7).wav,2.43,2.57,s,c,3,2.5143750000000007,2.5496875000000006
+.\data\Testaudio\Test audio (7).wav,2.52,2.61,c,i,0,2.52,2.5553125
+.\data\Testaudio\Test audio (7).wav,2.52,2.61,c,i,1,2.548125,2.5834375
+.\data\Testaudio\Test audio (7).wav,2.57,2.71,i,ɫ,0,2.57,2.6053124999999997
+.\data\Testaudio\Test audio (7).wav,2.57,2.71,i,ɫ,1,2.598125,2.6334375
+.\data\Testaudio\Test audio (7).wav,2.57,2.71,i,ɫ,2,2.62625,2.6615625
+.\data\Testaudio\Test audio (7).wav,2.57,2.71,i,ɫ,3,2.6543750000000004,2.6896875000000002
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,0,2.61,2.6453124999999997
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,1,2.638125,2.6734375
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,2,2.6662500000000002,2.7015625
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,3,2.6943750000000004,2.7296875000000003
+.\data\Testaudio\Test audio (7).wav,2.61,2.76,ɫ,d,4,2.7225000000000006,2.7578125000000004
+.\data\Testaudio\Test audio (7).wav,2.76,2.9,ʋ,ɜː,0,2.76,2.7953124999999996
+.\data\Testaudio\Test audio (7).wav,2.76,2.9,ʋ,ɜː,1,2.788125,2.8234375
+.\data\Testaudio\Test audio (7).wav,2.76,2.9,ʋ,ɜː,2,2.81625,2.8515625
+.\data\Testaudio\Test audio (7).wav,2.76,2.9,ʋ,ɜː,3,2.8443750000000003,2.8796875
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,0,2.8,2.8353124999999997
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,1,2.828125,2.8634375
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,2,2.85625,2.8915625
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,3,2.8843750000000004,2.9196875
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,4,2.9125000000000005,2.9478125000000004
+.\data\Testaudio\Test audio (7).wav,2.8,3.0,ɜː,k,5,2.9406250000000007,2.9759375000000006
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,0,2.9,2.9353124999999998
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,1,2.928125,2.9634375
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,2,2.9562500000000003,2.9915625
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,3,2.9843750000000004,3.0196875000000003
+.\data\Testaudio\Test audio (7).wav,2.9,3.06,k,ə,4,3.0125000000000006,3.0478125000000005
+.\data\Testaudio\Test audio (7).wav,3.0,3.13,ə,z,0,3.0,3.0353125
+.\data\Testaudio\Test audio (7).wav,3.0,3.13,ə,z,1,3.028125,3.0634375
+.\data\Testaudio\Test audio (7).wav,3.0,3.13,ə,z,2,3.0562500000000004,3.0915625
+.\data\Testaudio\Test audio (7).wav,3.0,3.13,ə,z,3,3.0843750000000005,3.1196875000000004
+.\data\Testaudio\Test audio (7).wav,3.13,3.25,a,n,0,3.13,3.1653124999999998
+.\data\Testaudio\Test audio (7).wav,3.13,3.25,a,n,1,3.158125,3.1934375
+.\data\Testaudio\Test audio (7).wav,3.13,3.25,a,n,2,3.1862500000000002,3.2215625
+.\data\Testaudio\Test audio (7).wav,3.13,3.25,a,n,3,3.2143750000000004,3.2496875000000003
+.\data\Testaudio\Test audio (7).wav,3.25,3.31,ð,a,0,3.25,3.2853125
+.\data\Testaudio\Test audio (7).wav,3.31,3.42,h,ɔ,0,3.31,3.3453125
+.\data\Testaudio\Test audio (7).wav,3.31,3.42,h,ɔ,1,3.3381250000000002,3.3734375
+.\data\Testaudio\Test audio (7).wav,3.31,3.42,h,ɔ,2,3.3662500000000004,3.4015625000000003
+.\data\Testaudio\Test audio (7).wav,3.39,3.49,ɔ,ɹ,0,3.39,3.4253125
+.\data\Testaudio\Test audio (7).wav,3.39,3.49,ɔ,ɹ,1,3.4181250000000003,3.4534375
+.\data\Testaudio\Test audio (7).wav,3.39,3.49,ɔ,ɹ,2,3.4462500000000005,3.4815625000000003
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,0,3.42,3.4553125
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,1,3.448125,3.4834375
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,2,3.4762500000000003,3.5115625
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,3,3.5043750000000005,3.5396875000000003
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,4,3.5325000000000006,3.5678125000000005
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,5,3.560625000000001,3.5959375000000007
+.\data\Testaudio\Test audio (7).wav,3.42,3.65,ɹ,aj,6,3.588750000000001,3.624062500000001
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,0,3.49,3.5253125
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,1,3.5181250000000004,3.5534375000000002
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,2,3.5462500000000006,3.5815625000000004
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,3,3.5743750000000007,3.6096875000000006
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,4,3.602500000000001,3.637812500000001
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,5,3.630625000000001,3.665937500000001
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,6,3.6587500000000013,3.694062500000001
+.\data\Testaudio\Test audio (7).wav,3.49,3.74,aj,z,7,3.6868750000000015,3.7221875000000013
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,0,3.65,3.6853124999999998
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,1,3.678125,3.7134375
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,2,3.7062500000000003,3.7415625
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,3,3.7343750000000004,3.7696875000000003
+.\data\Testaudio\Test audio (7).wav,3.65,3.8,z,u,4,3.7625000000000006,3.7978125000000005
+.\data\Testaudio\Test audio (7).wav,3.74,3.87,u,n,0,3.74,3.7753125
+.\data\Testaudio\Test audio (7).wav,3.74,3.87,u,n,1,3.7681250000000004,3.8034375000000002
+.\data\Testaudio\Test audio (7).wav,3.74,3.87,u,n,2,3.7962500000000006,3.8315625000000004
+.\data\Testaudio\Test audio (7).wav,3.74,3.87,u,n,3,3.8243750000000007,3.8596875000000006
+.\data\Testaudio\Test audio (8).wav,0.8,0.91,mʲ,i,0,0.8,0.8353125
+.\data\Testaudio\Test audio (8).wav,0.8,0.91,mʲ,i,1,0.828125,0.8634375
+.\data\Testaudio\Test audio (8).wav,0.8,0.91,mʲ,i,2,0.85625,0.8915624999999999
+.\data\Testaudio\Test audio (8).wav,0.87,1.0,i,s,0,0.87,0.9053125
+.\data\Testaudio\Test audio (8).wav,0.87,1.0,i,s,1,0.898125,0.9334374999999999
+.\data\Testaudio\Test audio (8).wav,0.87,1.0,i,s,2,0.9262499999999999,0.9615624999999999
+.\data\Testaudio\Test audio (8).wav,0.87,1.0,i,s,3,0.9543749999999999,0.9896874999999998
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,0,0.91,0.9453125
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,1,0.938125,0.9734375
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,2,0.9662499999999999,1.0015625
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,3,0.9943749999999999,1.0296874999999999
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,4,1.0225,1.0578125
+.\data\Testaudio\Test audio (8).wav,1.0,1.13,t,a,0,1.0,1.0353125
+.\data\Testaudio\Test audio (8).wav,1.0,1.13,t,a,1,1.028125,1.0634375
+.\data\Testaudio\Test audio (8).wav,1.0,1.13,t,a,2,1.05625,1.0915625
+.\data\Testaudio\Test audio (8).wav,1.0,1.13,t,a,3,1.0843749999999999,1.1196875
+.\data\Testaudio\Test audio (8).wav,1.13,1.26,b,l,0,1.13,1.1653125
+.\data\Testaudio\Test audio (8).wav,1.13,1.26,b,l,1,1.1581249999999998,1.1934375
+.\data\Testaudio\Test audio (8).wav,1.13,1.26,b,l,2,1.1862499999999998,1.2215624999999999
+.\data\Testaudio\Test audio (8).wav,1.13,1.26,b,l,3,1.2143749999999998,1.2496874999999998
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,0,1.2,1.2353125
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,1,1.228125,1.2634375
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,2,1.2562499999999999,1.2915625
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,3,1.2843749999999998,1.3196875
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,4,1.3124999999999998,1.3478124999999999
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,0,1.26,1.2953125
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,1,1.288125,1.3234375
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,2,1.31625,1.3515625
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,3,1.3443749999999999,1.3796875
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,4,1.3724999999999998,1.4078125
+.\data\Testaudio\Test audio (8).wav,1.43,1.53,ʋ,ɒ,0,1.43,1.4653125
+.\data\Testaudio\Test audio (8).wav,1.43,1.53,ʋ,ɒ,1,1.458125,1.4934375
+.\data\Testaudio\Test audio (8).wav,1.43,1.53,ʋ,ɒ,2,1.4862499999999998,1.5215625
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,0,1.46,1.4953125
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,1,1.488125,1.5234375
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,2,1.5162499999999999,1.5515625
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,3,1.5443749999999998,1.5796875
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,4,1.5724999999999998,1.6078124999999999
+.\data\Testaudio\Test audio (8).wav,1.61,1.72,ɹ,ɛ,0,1.61,1.6453125000000002
+.\data\Testaudio\Test audio (8).wav,1.61,1.72,ɹ,ɛ,1,1.638125,1.6734375000000001
+.\data\Testaudio\Test audio (8).wav,1.61,1.72,ɹ,ɛ,2,1.66625,1.7015625
+.\data\Testaudio\Test audio (8).wav,1.66,1.76,ɛ,dʲ,0,1.66,1.6953125
+.\data\Testaudio\Test audio (8).wav,1.66,1.76,ɛ,dʲ,1,1.6881249999999999,1.7234375
+.\data\Testaudio\Test audio (8).wav,1.66,1.76,ɛ,dʲ,2,1.7162499999999998,1.7515625
+.\data\Testaudio\Test audio (8).wav,1.72,1.83,dʲ,i,0,1.72,1.7553125
+.\data\Testaudio\Test audio (8).wav,1.72,1.83,dʲ,i,1,1.748125,1.7834375
+.\data\Testaudio\Test audio (8).wav,1.72,1.83,dʲ,i,2,1.7762499999999999,1.8115625
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,0,1.83,1.8653125000000002
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,1,1.858125,1.8934375
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,2,1.88625,1.9215625
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,3,1.914375,1.9496875
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,4,1.9425,1.9778125
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,0,1.99,2.0253125
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,1,2.018125,2.0534375
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,2,2.04625,2.0815625
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,3,2.0743750000000003,2.1096875
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,4,2.1025000000000005,2.1378125000000003
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,0,2.07,2.1053124999999997
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,1,2.098125,2.1334375
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,2,2.12625,2.1615625
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,3,2.1543750000000004,2.1896875000000002
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,4,2.1825000000000006,2.2178125000000004
+.\data\Testaudio\Test audio (8).wav,0.8,0.91,mʲ,i,0,0.8,0.8353125
+.\data\Testaudio\Test audio (8).wav,0.8,0.91,mʲ,i,1,0.828125,0.8634375
+.\data\Testaudio\Test audio (8).wav,0.8,0.91,mʲ,i,2,0.85625,0.8915624999999999
+.\data\Testaudio\Test audio (8).wav,0.87,1.0,i,s,0,0.87,0.9053125
+.\data\Testaudio\Test audio (8).wav,0.87,1.0,i,s,1,0.898125,0.9334374999999999
+.\data\Testaudio\Test audio (8).wav,0.87,1.0,i,s,2,0.9262499999999999,0.9615624999999999
+.\data\Testaudio\Test audio (8).wav,0.87,1.0,i,s,3,0.9543749999999999,0.9896874999999998
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,0,0.91,0.9453125
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,1,0.938125,0.9734375
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,2,0.9662499999999999,1.0015625
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,3,0.9943749999999999,1.0296874999999999
+.\data\Testaudio\Test audio (8).wav,0.91,1.07,s,t,4,1.0225,1.0578125
+.\data\Testaudio\Test audio (8).wav,1.0,1.13,t,a,0,1.0,1.0353125
+.\data\Testaudio\Test audio (8).wav,1.0,1.13,t,a,1,1.028125,1.0634375
+.\data\Testaudio\Test audio (8).wav,1.0,1.13,t,a,2,1.05625,1.0915625
+.\data\Testaudio\Test audio (8).wav,1.0,1.13,t,a,3,1.0843749999999999,1.1196875
+.\data\Testaudio\Test audio (8).wav,1.13,1.26,b,l,0,1.13,1.1653125
+.\data\Testaudio\Test audio (8).wav,1.13,1.26,b,l,1,1.1581249999999998,1.1934375
+.\data\Testaudio\Test audio (8).wav,1.13,1.26,b,l,2,1.1862499999999998,1.2215624999999999
+.\data\Testaudio\Test audio (8).wav,1.13,1.26,b,l,3,1.2143749999999998,1.2496874999999998
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,0,1.2,1.2353125
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,1,1.228125,1.2634375
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,2,1.2562499999999999,1.2915625
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,3,1.2843749999999998,1.3196875
+.\data\Testaudio\Test audio (8).wav,1.2,1.35,l,ɛ,4,1.3124999999999998,1.3478124999999999
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,0,1.26,1.2953125
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,1,1.288125,1.3234375
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,2,1.31625,1.3515625
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,3,1.3443749999999999,1.3796875
+.\data\Testaudio\Test audio (8).wav,1.26,1.43,ɛ,ɹ,4,1.3724999999999998,1.4078125
+.\data\Testaudio\Test audio (8).wav,1.43,1.53,ʋ,ɒ,0,1.43,1.4653125
+.\data\Testaudio\Test audio (8).wav,1.43,1.53,ʋ,ɒ,1,1.458125,1.4934375
+.\data\Testaudio\Test audio (8).wav,1.43,1.53,ʋ,ɒ,2,1.4862499999999998,1.5215625
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,0,1.46,1.4953125
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,1,1.488125,1.5234375
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,2,1.5162499999999999,1.5515625
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,3,1.5443749999999998,1.5796875
+.\data\Testaudio\Test audio (8).wav,1.46,1.61,ɒ,z,4,1.5724999999999998,1.6078124999999999
+.\data\Testaudio\Test audio (8).wav,1.61,1.72,ɹ,ɛ,0,1.61,1.6453125000000002
+.\data\Testaudio\Test audio (8).wav,1.61,1.72,ɹ,ɛ,1,1.638125,1.6734375000000001
+.\data\Testaudio\Test audio (8).wav,1.61,1.72,ɹ,ɛ,2,1.66625,1.7015625
+.\data\Testaudio\Test audio (8).wav,1.66,1.76,ɛ,dʲ,0,1.66,1.6953125
+.\data\Testaudio\Test audio (8).wav,1.66,1.76,ɛ,dʲ,1,1.6881249999999999,1.7234375
+.\data\Testaudio\Test audio (8).wav,1.66,1.76,ɛ,dʲ,2,1.7162499999999998,1.7515625
+.\data\Testaudio\Test audio (8).wav,1.72,1.83,dʲ,i,0,1.72,1.7553125
+.\data\Testaudio\Test audio (8).wav,1.72,1.83,dʲ,i,1,1.748125,1.7834375
+.\data\Testaudio\Test audio (8).wav,1.72,1.83,dʲ,i,2,1.7762499999999999,1.8115625
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,0,1.83,1.8653125000000002
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,1,1.858125,1.8934375
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,2,1.88625,1.9215625
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,3,1.914375,1.9496875
+.\data\Testaudio\Test audio (8).wav,1.83,1.99,f,a,4,1.9425,1.9778125
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,0,1.99,2.0253125
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,1,2.018125,2.0534375
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,2,2.04625,2.0815625
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,3,2.0743750000000003,2.1096875
+.\data\Testaudio\Test audio (8).wav,1.99,2.14,ç,i,4,2.1025000000000005,2.1378125000000003
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,0,2.07,2.1053124999999997
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,1,2.098125,2.1334375
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,2,2.12625,2.1615625
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,3,2.1543750000000004,2.1896875000000002
+.\data\Testaudio\Test audio (8).wav,2.07,2.22,i,m,4,2.1825000000000006,2.2178125000000004
+.\data\Testaudio\Test audio (9).wav,0.78,0.91,mʲ,i,0,0.78,0.8153125
+.\data\Testaudio\Test audio (9).wav,0.78,0.91,mʲ,i,1,0.808125,0.8434375
+.\data\Testaudio\Test audio (9).wav,0.78,0.91,mʲ,i,2,0.8362499999999999,0.8715624999999999
+.\data\Testaudio\Test audio (9).wav,0.78,0.91,mʲ,i,3,0.8643749999999999,0.8996874999999999
+.\data\Testaudio\Test audio (9).wav,0.85,0.99,i,s,0,0.85,0.8853125
+.\data\Testaudio\Test audio (9).wav,0.85,0.99,i,s,1,0.8781249999999999,0.9134374999999999
+.\data\Testaudio\Test audio (9).wav,0.85,0.99,i,s,2,0.9062499999999999,0.9415624999999999
+.\data\Testaudio\Test audio (9).wav,0.85,0.99,i,s,3,0.9343749999999998,0.9696874999999998
+.\data\Testaudio\Test audio (9).wav,0.91,1.05,s,t,0,0.91,0.9453125
+.\data\Testaudio\Test audio (9).wav,0.91,1.05,s,t,1,0.938125,0.9734375
+.\data\Testaudio\Test audio (9).wav,0.91,1.05,s,t,2,0.9662499999999999,1.0015625
+.\data\Testaudio\Test audio (9).wav,0.91,1.05,s,t,3,0.9943749999999999,1.0296874999999999
+.\data\Testaudio\Test audio (9).wav,0.99,1.13,t,a,0,0.99,1.0253125
+.\data\Testaudio\Test audio (9).wav,0.99,1.13,t,a,1,1.018125,1.0534375
+.\data\Testaudio\Test audio (9).wav,0.99,1.13,t,a,2,1.04625,1.0815625
+.\data\Testaudio\Test audio (9).wav,0.99,1.13,t,a,3,1.0743749999999999,1.1096875
+.\data\Testaudio\Test audio (9).wav,1.13,1.26,b,l,0,1.13,1.1653125
+.\data\Testaudio\Test audio (9).wav,1.13,1.26,b,l,1,1.1581249999999998,1.1934375
+.\data\Testaudio\Test audio (9).wav,1.13,1.26,b,l,2,1.1862499999999998,1.2215624999999999
+.\data\Testaudio\Test audio (9).wav,1.13,1.26,b,l,3,1.2143749999999998,1.2496874999999998
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,0,1.18,1.2153125
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,1,1.208125,1.2434375
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,2,1.2362499999999998,1.2715625
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,3,1.2643749999999998,1.2996874999999999
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,4,1.2924999999999998,1.3278124999999998
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,0,1.26,1.2953125
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,1,1.288125,1.3234375
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,2,1.31625,1.3515625
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,3,1.3443749999999999,1.3796875
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,4,1.3724999999999998,1.4078125
+.\data\Testaudio\Test audio (9).wav,1.42,1.52,ʋ,ɒ,0,1.42,1.4553125
+.\data\Testaudio\Test audio (9).wav,1.42,1.52,ʋ,ɒ,1,1.4481249999999999,1.4834375
+.\data\Testaudio\Test audio (9).wav,1.42,1.52,ʋ,ɒ,2,1.4762499999999998,1.5115625
+.\data\Testaudio\Test audio (9).wav,1.45,1.59,ɒ,z,0,1.45,1.4853125
+.\data\Testaudio\Test audio (9).wav,1.45,1.59,ɒ,z,1,1.478125,1.5134375
+.\data\Testaudio\Test audio (9).wav,1.45,1.59,ɒ,z,2,1.5062499999999999,1.5415625
+.\data\Testaudio\Test audio (9).wav,1.45,1.59,ɒ,z,3,1.5343749999999998,1.5696875
+.\data\Testaudio\Test audio (9).wav,1.59,1.71,ɹ,ɛ,0,1.59,1.6253125000000002
+.\data\Testaudio\Test audio (9).wav,1.59,1.71,ɹ,ɛ,1,1.618125,1.6534375000000001
+.\data\Testaudio\Test audio (9).wav,1.59,1.71,ɹ,ɛ,2,1.64625,1.6815625
+.\data\Testaudio\Test audio (9).wav,1.59,1.71,ɹ,ɛ,3,1.674375,1.7096875
+.\data\Testaudio\Test audio (9).wav,1.65,1.74,ɛ,dʲ,0,1.65,1.6853125
+.\data\Testaudio\Test audio (9).wav,1.65,1.74,ɛ,dʲ,1,1.6781249999999999,1.7134375
+.\data\Testaudio\Test audio (9).wav,1.71,1.83,dʲ,i,0,1.71,1.7453125
+.\data\Testaudio\Test audio (9).wav,1.71,1.83,dʲ,i,1,1.738125,1.7734375
+.\data\Testaudio\Test audio (9).wav,1.71,1.83,dʲ,i,2,1.7662499999999999,1.8015625
+.\data\Testaudio\Test audio (9).wav,1.71,1.83,dʲ,i,3,1.7943749999999998,1.8296875
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,0,1.83,1.8653125000000002
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,1,1.858125,1.8934375
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,2,1.88625,1.9215625
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,3,1.914375,1.9496875
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,4,1.9425,1.9778125
+.\data\Testaudio\Test audio (9).wav,2.0,2.13,ç,i,0,2.0,2.0353125
+.\data\Testaudio\Test audio (9).wav,2.0,2.13,ç,i,1,2.028125,2.0634375
+.\data\Testaudio\Test audio (9).wav,2.0,2.13,ç,i,2,2.0562500000000004,2.0915625
+.\data\Testaudio\Test audio (9).wav,2.0,2.13,ç,i,3,2.0843750000000005,2.1196875000000004
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,0,2.06,2.0953125
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,1,2.0881250000000002,2.1234375
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,2,2.1162500000000004,2.1515625000000003
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,3,2.1443750000000006,2.1796875000000004
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,4,2.1725000000000008,2.2078125000000006
+.\data\Testaudio\Test audio (9).wav,0.78,0.91,mʲ,i,0,0.78,0.8153125
+.\data\Testaudio\Test audio (9).wav,0.78,0.91,mʲ,i,1,0.808125,0.8434375
+.\data\Testaudio\Test audio (9).wav,0.78,0.91,mʲ,i,2,0.8362499999999999,0.8715624999999999
+.\data\Testaudio\Test audio (9).wav,0.78,0.91,mʲ,i,3,0.8643749999999999,0.8996874999999999
+.\data\Testaudio\Test audio (9).wav,0.85,0.99,i,s,0,0.85,0.8853125
+.\data\Testaudio\Test audio (9).wav,0.85,0.99,i,s,1,0.8781249999999999,0.9134374999999999
+.\data\Testaudio\Test audio (9).wav,0.85,0.99,i,s,2,0.9062499999999999,0.9415624999999999
+.\data\Testaudio\Test audio (9).wav,0.85,0.99,i,s,3,0.9343749999999998,0.9696874999999998
+.\data\Testaudio\Test audio (9).wav,0.91,1.05,s,t,0,0.91,0.9453125
+.\data\Testaudio\Test audio (9).wav,0.91,1.05,s,t,1,0.938125,0.9734375
+.\data\Testaudio\Test audio (9).wav,0.91,1.05,s,t,2,0.9662499999999999,1.0015625
+.\data\Testaudio\Test audio (9).wav,0.91,1.05,s,t,3,0.9943749999999999,1.0296874999999999
+.\data\Testaudio\Test audio (9).wav,0.99,1.13,t,a,0,0.99,1.0253125
+.\data\Testaudio\Test audio (9).wav,0.99,1.13,t,a,1,1.018125,1.0534375
+.\data\Testaudio\Test audio (9).wav,0.99,1.13,t,a,2,1.04625,1.0815625
+.\data\Testaudio\Test audio (9).wav,0.99,1.13,t,a,3,1.0743749999999999,1.1096875
+.\data\Testaudio\Test audio (9).wav,1.13,1.26,b,l,0,1.13,1.1653125
+.\data\Testaudio\Test audio (9).wav,1.13,1.26,b,l,1,1.1581249999999998,1.1934375
+.\data\Testaudio\Test audio (9).wav,1.13,1.26,b,l,2,1.1862499999999998,1.2215624999999999
+.\data\Testaudio\Test audio (9).wav,1.13,1.26,b,l,3,1.2143749999999998,1.2496874999999998
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,0,1.18,1.2153125
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,1,1.208125,1.2434375
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,2,1.2362499999999998,1.2715625
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,3,1.2643749999999998,1.2996874999999999
+.\data\Testaudio\Test audio (9).wav,1.18,1.34,l,ɛ,4,1.2924999999999998,1.3278124999999998
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,0,1.26,1.2953125
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,1,1.288125,1.3234375
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,2,1.31625,1.3515625
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,3,1.3443749999999999,1.3796875
+.\data\Testaudio\Test audio (9).wav,1.26,1.42,ɛ,ɹ,4,1.3724999999999998,1.4078125
+.\data\Testaudio\Test audio (9).wav,1.42,1.52,ʋ,ɒ,0,1.42,1.4553125
+.\data\Testaudio\Test audio (9).wav,1.42,1.52,ʋ,ɒ,1,1.4481249999999999,1.4834375
+.\data\Testaudio\Test audio (9).wav,1.42,1.52,ʋ,ɒ,2,1.4762499999999998,1.5115625
+.\data\Testaudio\Test audio (9).wav,1.45,1.59,ɒ,z,0,1.45,1.4853125
+.\data\Testaudio\Test audio (9).wav,1.45,1.59,ɒ,z,1,1.478125,1.5134375
+.\data\Testaudio\Test audio (9).wav,1.45,1.59,ɒ,z,2,1.5062499999999999,1.5415625
+.\data\Testaudio\Test audio (9).wav,1.45,1.59,ɒ,z,3,1.5343749999999998,1.5696875
+.\data\Testaudio\Test audio (9).wav,1.59,1.71,ɹ,ɛ,0,1.59,1.6253125000000002
+.\data\Testaudio\Test audio (9).wav,1.59,1.71,ɹ,ɛ,1,1.618125,1.6534375000000001
+.\data\Testaudio\Test audio (9).wav,1.59,1.71,ɹ,ɛ,2,1.64625,1.6815625
+.\data\Testaudio\Test audio (9).wav,1.59,1.71,ɹ,ɛ,3,1.674375,1.7096875
+.\data\Testaudio\Test audio (9).wav,1.65,1.74,ɛ,dʲ,0,1.65,1.6853125
+.\data\Testaudio\Test audio (9).wav,1.65,1.74,ɛ,dʲ,1,1.6781249999999999,1.7134375
+.\data\Testaudio\Test audio (9).wav,1.71,1.83,dʲ,i,0,1.71,1.7453125
+.\data\Testaudio\Test audio (9).wav,1.71,1.83,dʲ,i,1,1.738125,1.7734375
+.\data\Testaudio\Test audio (9).wav,1.71,1.83,dʲ,i,2,1.7662499999999999,1.8015625
+.\data\Testaudio\Test audio (9).wav,1.71,1.83,dʲ,i,3,1.7943749999999998,1.8296875
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,0,1.83,1.8653125000000002
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,1,1.858125,1.8934375
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,2,1.88625,1.9215625
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,3,1.914375,1.9496875
+.\data\Testaudio\Test audio (9).wav,1.83,2.0,f,a,4,1.9425,1.9778125
+.\data\Testaudio\Test audio (9).wav,2.0,2.13,ç,i,0,2.0,2.0353125
+.\data\Testaudio\Test audio (9).wav,2.0,2.13,ç,i,1,2.028125,2.0634375
+.\data\Testaudio\Test audio (9).wav,2.0,2.13,ç,i,2,2.0562500000000004,2.0915625
+.\data\Testaudio\Test audio (9).wav,2.0,2.13,ç,i,3,2.0843750000000005,2.1196875000000004
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,0,2.06,2.0953125
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,1,2.0881250000000002,2.1234375
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,2,2.1162500000000004,2.1515625000000003
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,3,2.1443750000000006,2.1796875000000004
+.\data\Testaudio\Test audio (9).wav,2.06,2.21,i,m,4,2.1725000000000008,2.2078125000000006

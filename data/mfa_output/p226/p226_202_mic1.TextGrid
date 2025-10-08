@@ -1,0 +1,96 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 2.108812 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 2.108812 
+        intervals: size = 7 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.95 
+            text = "" 
+        intervals [2]:
+            xmin = 0.95 
+            xmax = 1.11 
+            text = "they" 
+        intervals [3]:
+            xmin = 1.11 
+            xmax = 1.22 
+            text = "are" 
+        intervals [4]:
+            xmin = 1.22 
+            xmax = 1.36 
+            text = "in" 
+        intervals [5]:
+            xmin = 1.36 
+            xmax = 1.57 
+            text = "the" 
+        intervals [6]:
+            xmin = 1.57 
+            xmax = 1.87 
+            text = "euro" 
+        intervals [7]:
+            xmin = 1.87 
+            xmax = 2.108812 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "phones" 
+        xmin = 0 
+        xmax = 2.108812 
+        intervals: size = 12 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.95 
+            text = "" 
+        intervals [2]:
+            xmin = 0.95 
+            xmax = 1.0 
+            text = "ð" 
+        intervals [3]:
+            xmin = 1.0 
+            xmax = 1.11 
+            text = "e" 
+        intervals [4]:
+            xmin = 1.11 
+            xmax = 1.22 
+            text = "a" 
+        intervals [5]:
+            xmin = 1.22 
+            xmax = 1.3 
+            text = "i" 
+        intervals [6]:
+            xmin = 1.3 
+            xmax = 1.36 
+            text = "n" 
+        intervals [7]:
+            xmin = 1.36 
+            xmax = 1.39 
+            text = "ð" 
+        intervals [8]:
+            xmin = 1.39 
+            xmax = 1.57 
+            text = "a" 
+        intervals [9]:
+            xmin = 1.57 
+            xmax = 1.6 
+            text = "j" 
+        intervals [10]:
+            xmin = 1.6 
+            xmax = 1.77 
+            text = "ɝ" 
+        intervals [11]:
+            xmin = 1.77 
+            xmax = 1.87 
+            text = "ow" 
+        intervals [12]:
+            xmin = 1.87 
+            xmax = 2.108812 
+            text = "" 

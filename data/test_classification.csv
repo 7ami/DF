@@ -1,0 +1,11 @@
+wav,mean_of_window_mean_z,frac_windows_with_any_tube_over_2,prediction,confidence,reason
+.\data\Testaudio\Test audio (8).wav,0.9276508680594204,0.4274193548387097,SUSPICIOUS,0.268,frac_windows_with_any_tube_over_2 0.427 > 0.4
+.\data\Testaudio\Test audio (1).wav,0.8869369064886969,0.4072847682119205,SUSPICIOUS,0.228,frac_windows_with_any_tube_over_2 0.407 > 0.4
+.\data\Testaudio\Test audio (3).wav,0.8580791789360303,0.2823529411764706,REAL,0.104,mean_z 0.858 <= 1.2 and frac_windows 0.282 <= 0.4
+.\data\Testaudio\Test audio (4).wav,0.8562650206575461,0.375,REAL,0.184,mean_z 0.856 <= 1.2 and frac_windows 0.375 <= 0.4
+.\data\Testaudio\Test audio (6).wav,0.8548553848781575,0.2921348314606741,REAL,0.11,mean_z 0.855 <= 1.2 and frac_windows 0.292 <= 0.4
+.\data\Testaudio\Test audio (2).wav,0.8546524461104936,0.328125,REAL,0.142,mean_z 0.855 <= 1.2 and frac_windows 0.328 <= 0.4
+.\data\Testaudio\Test audio (5).wav,0.8495473063911297,0.2948717948717949,REAL,0.11,mean_z 0.850 <= 1.2 and frac_windows 0.295 <= 0.4
+.\data\Testaudio\Test audio (7).wav,0.8443497171985729,0.3230769230769231,REAL,0.132,mean_z 0.844 <= 1.2 and frac_windows 0.323 <= 0.4
+.\data\Testaudio\Test audio (9).wav,0.8272830585547712,0.3360655737704918,REAL,0.134,mean_z 0.827 <= 1.2 and frac_windows 0.336 <= 0.4
+.\data\Testaudio\Test audio (10).wav,0.8149473427896708,0.2666666666666666,REAL,0.066,mean_z 0.815 <= 1.2 and frac_windows 0.267 <= 0.4
